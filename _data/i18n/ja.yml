@@ -27,12 +27,12 @@ all_publications_title: "すべての出版物"
 # Talk types
 talk_types:
   invited: "招待講演"
-  communication: "口頭コミュニケーション"
+  communication: "口頭発表"
   plenary: "全体講演"
   panel: "パネル"
   poster: "ポスター"
   workshop: "ワークショップ"
-  keynote: "基調"
+  keynote: "基調講演"
 
 # Press types
 press_types:
@@ -43,34 +43,37 @@ outreach_types:
   article: "記事"
   tv: "テレビ"
   interview: "インタビュー"
-  radio: "無線"
+  radio: "ラジオ"
 access_text: "アクセス"
 view_citations: "引用を見る"
 citations: "引用"
 total_citations: "総引用数"
 cited_by_title: "引用者"
-abstract_label: "抽象的な"
+abstract_label: "要旨"
 view_achievements: "実績を見る"
 hide_achievements: "実績を非表示にする"
 toggle_achievements: "実績の切り替え"
 
 # Publication types
 publication_types:
-  article: "記事"
+  article: "論文"
   incollection: "本の章"
-  inproceedings: "議事録"
+  inproceedings: "会議論文"
   inbook: "章"
   book: "本"
   phdthesis: "博士論文"
   mastersthesis: "修士論文"
-  inpress: "プレス中"
+  inpress: "刊行予定"
   techreport: "テクニカルレポート"
   misc: "その他"
-  proceedings: "議事録"
+  proceedings: "会議論文集"
   manual: "マニュアル"
   booklet: "冊子"
   model: "モデル"
   project: "プロジェクト"
+  chapter: "章"
+  database: "データベース"
+  dataset: "データセット"
 
 # Publication text
 publication_text:
@@ -95,7 +98,7 @@ months:
 outreach:
   more_title: "その他の記事とメディア"
   read: "読む"
-  watch: "時計"
+  watch: "動画を見る"
   listen: "聞く"
 language_selector: 言語セレクター
 read_article: 記事を読む

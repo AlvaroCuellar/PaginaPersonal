@@ -29,7 +29,7 @@ talk_types:
   invited: "الحديث المدعو"
   communication: "التواصل الشفهي"
   plenary: "محاضرة عامة"
-  panel: "لوحة"
+  panel: "جلسة نقاشية"
   poster: "ملصق"
   workshop: "ورشة عمل"
   keynote: "الكلمة الرئيسية"
@@ -40,12 +40,12 @@ press_types:
 
 # Outreach types
 outreach_types:
-  article: "شرط"
+  article: "مقال"
   tv: "تلفزيون"
   interview: "مقابلة"
   radio: "راديو"
 access_text: "وصول"
-view_citations: "عرض الاقتباسات"
+view_citations: "عرض الاستشهادات"
 citations: "الاستشهادات"
 total_citations: "مجموع الاستشهادات"
 cited_by_title: "استشهد بها"
@@ -56,21 +56,24 @@ toggle_achievements: "تبديل الإنجازات"
 
 # Publication types
 publication_types:
-  article: "شرط"
+  article: "مقال"
   incollection: "فصل الكتاب"
-  inproceedings: "الإجراءات"
+  inproceedings: "بحث في أعمال مؤتمر"
   inbook: "الفصل"
   book: "كتاب"
   phdthesis: "رسالة دكتوراه"
   mastersthesis: "رسالة الماجستير"
-  inpress: "في الصحافة"
+  inpress: "قيد النشر"
   techreport: "التقرير الفني"
   misc: "متنوع"
-  proceedings: "الإجراءات"
-  manual: "يدوي"
+  proceedings: "أعمال مؤتمر"
+  manual: "دليل"
   booklet: "كتيب"
   model: "نموذج"
   project: "مشروع"
+  chapter: "فصل"
+  database: "قاعدة بيانات"
+  dataset: "مجموعة بيانات"
 
 # Publication text
 publication_text:

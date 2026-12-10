@@ -29,10 +29,10 @@ talk_types:
   invited: "特邀演讲"
   communication: "口头交流"
   plenary: "全体报告"
-  panel: "控制板"
+  panel: "圆桌讨论"
   poster: "海报"
-  workshop: "车间"
-  keynote: "基调"
+  workshop: "工作坊"
+  keynote: "主旨报告"
 
 # Press types
 press_types:
@@ -42,35 +42,38 @@ press_types:
 outreach_types:
   article: "文章"
   tv: "电视"
-  interview: "面试"
-  radio: "收音机"
-access_text: "使用权"
+  interview: "访谈"
+  radio: "广播"
+access_text: "查看"
 view_citations: "查看引文"
 citations: "引文"
 total_citations: "总引用次数"
 cited_by_title: "被引用者"
-abstract_label: "抽象的"
+abstract_label: "摘要"
 view_achievements: "查看成就"
 hide_achievements: "隐藏成就"
 toggle_achievements: "切换成就"
 
 # Publication types
 publication_types:
-  article: "文章"
+  article: "论文"
   incollection: "本书章节"
-  inproceedings: "会议记录"
+  inproceedings: "会议论文"
   inbook: "章"
   book: "书"
   phdthesis: "博士论文"
   mastersthesis: "硕士论文"
-  inpress: "新闻中"
+  inpress: "待刊"
   techreport: "技术报告"
   misc: "各种各样的"
-  proceedings: "会议记录"
-  manual: "手动的"
+  proceedings: "会议论文集"
+  manual: "手册"
   booklet: "小册子"
   model: "模型"
   project: "项目"
+  chapter: "章节"
+  database: "数据库"
+  dataset: "数据集"
 
 # Publication text
 publication_text:
@@ -95,7 +98,7 @@ months:
 outreach:
   more_title: "更多文章和媒体"
   read: "读"
-  watch: "手表"
+  watch: "观看"
   listen: "听"
 language_selector: 语言选择器
 read_article: 阅读文章

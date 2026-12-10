@@ -1,6 +1,7 @@
 <section id="publications" class="publications scrollto">
   <div class="row clearfix">
     {% assign lang = page.lang | default: 'es' %}
+    {% assign total_citations_label = site.data.i18n[lang].total_citations | default: 'citas totales' %}
     <div class="col-1">
       <div class="section-heading">
         {% if site.data.home.publications.subtitle[lang] %}
@@ -15,7 +16,7 @@
         <div class="total-citations">
           <i class="fa fa-quote-left"></i>
           <span class="total-citations-number ">{{ total_citations }}</span>
-          <span class="total-citations-label">{{ site.data.i18n[lang].total_citations | default: "citas totales" }}</span>
+          <span class="total-citations-label">{{ total_citations_label | escape }}</span>
         </div>
         {% endif %}
       </div>
@@ -24,23 +25,29 @@
       {% assign citation_timeline = site.data.home.publications.citation_timeline %}
       {% assign first_citation_point = citation_timeline | first %}
       {% assign last_citation_point = citation_timeline | last %}
+      {% assign chart_copy = site.data.citation_chart[lang] | default: site.data.citation_chart.en %}
+      {% assign chart_description = chart_copy.description
+        | replace: '{start_count}', first_citation_point.cumulative
+        | replace: '{start_year}', first_citation_point.year
+        | replace: '{end_count}', last_citation_point.cumulative
+        | replace: '{end_year}', last_citation_point.year %}
       <figure class="citations-timeline" aria-labelledby="citations-timeline-title">
         <figcaption class="citations-timeline-header">
           <div>
             <span class="citations-timeline-kicker">{{ first_citation_point.year }}—{{ last_citation_point.year }}</span>
             <h3 id="citations-timeline-title">
-              {% if lang == 'es' %}Evolución de las citas{% else %}Citation growth{% endif %}
+              {{ chart_copy.title | escape }}
             </h3>
             <span class="citations-timeline-subtitle">{{ site.data.home.publications.citation_timeline_subtitle[lang] | default: site.data.home.publications.citation_timeline_subtitle.en }}</span>
           </div>
           <div class="citations-timeline-total">
             <span class="citations-timeline-total-value">{{ total_citations }}</span>
-            <span>{% if lang == 'es' %}citas totales{% else %}total citations{% endif %}</span>
+            <span>{{ total_citations_label | escape }}</span>
           </div>
         </figcaption>
 
         <div class="citations-chart">
-          <svg class="citations-line-svg" viewBox="0 0 900 320" role="group" aria-label="{% if lang == 'es' %}Las citas acumuladas crecen de {{ first_citation_point.cumulative }} en {{ first_citation_point.year }} a {{ last_citation_point.cumulative }} en {{ last_citation_point.year }}. Cada punto muestra las citas recibidas ese año.{% else %}Cumulative citations grow from {{ first_citation_point.cumulative }} in {{ first_citation_point.year }} to {{ last_citation_point.cumulative }} in {{ last_citation_point.year }}. Each point shows citations received that year.{% endif %}">
+          <svg class="citations-line-svg" viewBox="0 0 900 320" role="group" aria-label="{{ chart_description | escape }}">
             <defs>
               <linearGradient id="citations-area-gradient" x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" class="citations-area-stop citations-area-stop-top"></stop>
@@ -64,17 +71,24 @@
             <path class="citations-line" pathLength="1" d="{{ site.data.home.publications.citation_chart_line_path }}"></path>
 
             {% for point in citation_timeline %}
-            <g class="citation-point{% if point.last %} citation-point-current{% endif %}" tabindex="0" transform="translate({{ point.x }} {{ point.y }})" aria-label="{{ point.year }}: {{ point.count }} {% if lang == 'es' %}{% if point.count == 1 %}cita{% else %}citas{% endif %} ese año, {{ point.cumulative }} {% if point.cumulative == 1 %}acumulada{% else %}acumuladas{% endif %}{% else %}{% if point.count == 1 %}citation{% else %}citations{% endif %} that year, {{ point.cumulative }} cumulative{% endif %}">
+            {% assign point_label = chart_copy.point_label
+              | replace: '{year}', point.year
+              | replace: '{count}', point.count
+              | replace: '{cumulative}', point.cumulative %}
+            {% assign point_tooltip = chart_copy.tooltip
+              | replace: '{count}', point.count
+              | replace: '{cumulative}', point.cumulative %}
+            <g class="citation-point{% if point.last %} citation-point-current{% endif %}" tabindex="0" transform="translate({{ point.x }} {{ point.y }})" aria-label="{{ point_label | escape }}">
               <circle class="citation-hit-area" r="{% if point.last %}20{% else %}19{% endif %}"></circle>
               <circle r="{% if point.last %}8{% else %}7{% endif %}"></circle>
               {% if point.first %}
-              <g class="citation-tooltip citation-tooltip-start"><rect x="-4" y="-67" width="224" height="51" rx="10"></rect><text x="108" y="-47"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="108" dy="17">{{ point.count }} {% if lang == 'es' %}ese año · {{ point.cumulative }} {% if point.cumulative == 1 %}acumulada{% else %}acumuladas{% endif %}{% else %}that year · {{ point.cumulative }} cumulative{% endif %}</tspan></text></g>
+              <g class="citation-tooltip citation-tooltip-start"><rect x="-4" y="-67" width="224" height="51" rx="10"></rect><text x="108" y="-47"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="108" dy="17">{{ point_tooltip | escape }}</tspan></text></g>
               {% elsif point.last %}
-              <g class="citation-tooltip citation-tooltip-end"><rect x="-224" y="14" width="224" height="51" rx="10"></rect><text x="-112" y="34"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="-112" dy="17">{{ point.count }} {% if lang == 'es' %}ese año · {{ point.cumulative }} acumuladas{% else %}that year · {{ point.cumulative }} cumulative{% endif %}</tspan></text></g>
+              <g class="citation-tooltip citation-tooltip-end"><rect x="-224" y="14" width="224" height="51" rx="10"></rect><text x="-112" y="34"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="-112" dy="17">{{ point_tooltip | escape }}</tspan></text></g>
               {% elsif point.tooltip_below %}
-              <g class="citation-tooltip citation-tooltip-top"><rect x="-112" y="15" width="224" height="51" rx="10"></rect><text x="0" y="35"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="0" dy="17">{{ point.count }} {% if lang == 'es' %}ese año · {{ point.cumulative }} acumuladas{% else %}that year · {{ point.cumulative }} cumulative{% endif %}</tspan></text></g>
+              <g class="citation-tooltip citation-tooltip-top"><rect x="-112" y="15" width="224" height="51" rx="10"></rect><text x="0" y="35"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="0" dy="17">{{ point_tooltip | escape }}</tspan></text></g>
               {% else %}
-              <g class="citation-tooltip"><rect x="-112" y="-67" width="224" height="51" rx="10"></rect><text x="0" y="-47"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="0" dy="17">{{ point.count }} {% if lang == 'es' %}ese año · {{ point.cumulative }} acumuladas{% else %}that year · {{ point.cumulative }} cumulative{% endif %}</tspan></text></g>
+              <g class="citation-tooltip"><rect x="-112" y="-67" width="224" height="51" rx="10"></rect><text x="0" y="-47"><tspan class="citation-tooltip-year">{{ point.year }}</tspan><tspan x="0" dy="17">{{ point_tooltip | escape }}</tspan></text></g>
               {% endif %}
             </g>
             {% endfor %}

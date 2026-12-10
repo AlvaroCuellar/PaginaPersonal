@@ -57,7 +57,7 @@ toggle_achievements: "Alternar logros"
 publication_types:
   article: "Artículo"
   incollection: "Capítulo de libro"
-  inproceedings: "Actas"
+  inproceedings: "Contribución en actas"
   inbook: "Capítulo"
   book: "Libro"
   phdthesis: "Tesis doctoral"
@@ -70,6 +70,9 @@ publication_types:
   booklet: "Folleto"
   model: "Modelo"
   project: "Proyecto"
+  chapter: "Capítulo"
+  database: "Base de datos"
+  dataset: "Conjunto de datos"
 
 # Publication text
 publication_text:

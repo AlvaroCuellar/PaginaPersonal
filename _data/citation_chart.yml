@@ -1,0 +1,55 @@
+es:
+  title: Evolución de las citas
+  description: "Las citas acumuladas pasan de {start_count} en {start_year} a {end_count} en {end_year}. Cada punto muestra las citas recibidas ese año."
+  point_label: "{year}. Citas de ese año: {count}. Acumuladas: {cumulative}."
+  tooltip: "{count} ese año · {cumulative} en total"
+en:
+  title: Citation growth
+  description: "Cumulative citations rise from {start_count} in {start_year} to {end_count} in {end_year}. Each point shows the citations received that year."
+  point_label: "{year}. Citations that year: {count}. Cumulative: {cumulative}."
+  tooltip: "{count} that year · {cumulative} cumulative"
+fr:
+  title: Évolution des citations
+  description: "Le nombre cumulé de citations passe de {start_count} en {start_year} à {end_count} en {end_year}. Chaque point indique les citations reçues cette année-là."
+  point_label: "{year}. Citations de l’année : {count}. Cumul : {cumulative}."
+  tooltip: "{count} sur l’année · {cumulative} au total"
+pt:
+  title: Evolução das citações
+  description: "O número acumulado de citações passa de {start_count} em {start_year} para {end_count} em {end_year}. Cada ponto indica as citações recebidas nesse ano."
+  point_label: "{year}. Citações nesse ano: {count}. Acumuladas: {cumulative}."
+  tooltip: "{count} nesse ano · {cumulative} no total"
+it:
+  title: Andamento delle citazioni
+  description: "Le citazioni cumulative passano da {start_count} nel {start_year} a {end_count} nel {end_year}. Ogni punto indica le citazioni ricevute in quell’anno."
+  point_label: "{year}. Citazioni nell’anno: {count}. Totale cumulativo: {cumulative}."
+  tooltip: "{count} nell’anno · {cumulative} in totale"
+de:
+  title: Entwicklung der Zitationen
+  description: "Die kumulierte Zahl der Zitationen steigt von {start_count} im Jahr {start_year} auf {end_count} im Jahr {end_year}. Jeder Punkt zeigt die im jeweiligen Jahr erhaltenen Zitationen."
+  point_label: "{year}. Zitationen im Jahr: {count}. Kumuliert: {cumulative}."
+  tooltip: "{count} im Jahr · {cumulative} insgesamt"
+zh:
+  title: 引用趋势
+  description: "累计引用次数从 {start_year} 年的 {start_count} 次增至 {end_year} 年的 {end_count} 次。每个数据点表示当年的引用次数。"
+  point_label: "{year} 年。当年引用 {count} 次，累计 {cumulative} 次。"
+  tooltip: "当年 {count} 次 · 累计 {cumulative} 次"
+ja:
+  title: 被引用数の推移
+  description: "累計被引用数は{start_year}年の{start_count}件から{end_year}年の{end_count}件に増加しました。各点はその年の被引用数を示します。"
+  point_label: "{year}年。その年の被引用数は{count}件、累計は{cumulative}件。"
+  tooltip: "当年 {count} 件 · 累計 {cumulative} 件"
+ko:
+  title: 인용 추이
+  description: "누적 인용 횟수는 {start_year}년 {start_count}회에서 {end_year}년 {end_count}회로 늘었습니다. 각 점은 해당 연도의 인용 횟수를 나타냅니다."
+  point_label: "{year}년. 해당 연도 인용 {count}회, 누적 {cumulative}회."
+  tooltip: "해당 연도 {count}회 · 누적 {cumulative}회"
+ru:
+  title: Динамика цитирования
+  description: "Накопленное число цитирований выросло с {start_count} в {start_year} году до {end_count} в {end_year} году. Каждая точка показывает число цитирований за соответствующий год."
+  point_label: "{year} год. Цитирований за год: {count}. Накопленное число: {cumulative}."
+  tooltip: "За год: {count} · всего: {cumulative}"
+ar:
+  title: تطوّر عدد الاستشهادات
+  description: "ارتفع العدد التراكمي للاستشهادات من {start_count} في عام {start_year} إلى {end_count} في عام {end_year}. وتوضح كل نقطة عدد الاستشهادات في ذلك العام."
+  point_label: "عام {year}. عدد الاستشهادات خلال العام: {count}. العدد التراكمي: {cumulative}."
+  tooltip: "خلال العام: {count} · تراكميًا: {cumulative}"

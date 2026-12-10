@@ -15,7 +15,7 @@ featured_label: "Hervorgehoben"
 
 # Talks section titles
 featured_talks_title: "Empfohlene Vorträge"
-all_talks_title: "Alle Gespräche"
+all_talks_title: "Alle Vorträge"
 carousel_scroll_hint: "Mehr sehen"
 swipe_hint: "Wischen Sie, um mehr zu sehen"
 
@@ -31,7 +31,7 @@ talk_types:
   plenary: "Plenarvortrag"
   panel: "Panel"
   poster: "Poster"
-  workshop: "Werkstatt"
+  workshop: "Workshop"
   keynote: "Keynote"
 
 # Press types
@@ -41,15 +41,15 @@ press_types:
 # Outreach types
 outreach_types:
   article: "Artikel"
-  tv: "Fernseher"
+  tv: "Fernsehen"
   interview: "Interview"
   radio: "Radio"
 access_text: "Zugang"
-view_citations: "Zitate anzeigen"
-citations: "Zitate"
-total_citations: "Gesamtzitate"
+view_citations: "Zitationen anzeigen"
+citations: "Zitationen"
+total_citations: "Zitationen insgesamt"
 cited_by_title: "Zitiert von"
-abstract_label: "Abstrakt"
+abstract_label: "Zusammenfassung"
 view_achievements: "Erfolge anzeigen"
 hide_achievements: "Erfolge ausblenden"
 toggle_achievements: "Erfolge umschalten"
@@ -58,7 +58,7 @@ toggle_achievements: "Erfolge umschalten"
 publication_types:
   article: "Artikel"
   incollection: "Buchkapitel"
-  inproceedings: "Verfahren"
+  inproceedings: "Beitrag in einem Tagungsband"
   inbook: "Kapitel"
   book: "Buch"
   phdthesis: "Doktorarbeit"
@@ -66,11 +66,14 @@ publication_types:
   inpress: "Im Druck"
   techreport: "Technischer Bericht"
   misc: "Verschiedenes"
-  proceedings: "Verfahren"
+  proceedings: "Tagungsband"
   manual: "Handbuch"
   booklet: "Broschüre"
   model: "Modell"
   project: "Projekt"
+  chapter: "Kapitel"
+  database: "Datenbank"
+  dataset: "Datensatz"
 
 # Publication text
 publication_text:

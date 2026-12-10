@@ -73,9 +73,9 @@ research_lines:
   - title:
       es: "Construcción de corpus"
       en: "Corpus Construction"
-      fr: Construction du corpus
-      pt: Construção do Corpus
-      it: Costruzione del corpo
+      fr: Constitution de corpus
+      pt: Construção de corpora
+      it: Costruzione di corpora
       de: Korpuskonstruktion
       zh: 语料库建设
       ja: コーパス構築
@@ -90,8 +90,8 @@ research_lines:
       it: Sviluppo di grandi corpora digitali del teatro dell'Età dell'Oro con metadati arricchiti e annotazione linguistica avanzata.
       de: Entwicklung großer digitaler Korpora des Theaters des Goldenen Zeitalters mit angereicherten Metadaten und fortschrittlicher sprachlicher Annotation.
       zh: 开发具有丰富元数据和高级语言注释的黄金时代戏剧大型数字语料库。
-      ja: 充実したメタデータと高度な言語注釈を備えた黄金時代劇場の大規模なデジタル コーパスの開発。
-      ko: 풍부한 메타데이터와 고급 언어 주석을 갖춘 황금 시대 극장의 대규모 디지털 자료 개발.
+      ja: 詳細なメタデータと高度な言語学的アノテーションを付した、スペイン黄金世紀の戯曲の大規模デジタルコーパスの構築。
+      ko: 풍부한 메타데이터와 고급 언어 주석을 갖춘 스페인 황금기 연극 텍스트의 대규모 디지털 코퍼스 구축.
       ru: Разработка крупных цифровых корпусов театра Золотого века с обогащенными метаданными и расширенными лингвистическими аннотациями.
       ar: تطوير مجموعات رقمية كبيرة لمسرح العصر الذهبي مع البيانات الوصفية الغنية والتعليقات اللغوية المتقدمة.
     image: "fondo.png"
@@ -148,7 +148,7 @@ research_lines:
     image: "fondo.png"
   - title:
       es: "Detección automática de copistas"
-      en: "Automatic Copyist Detection"
+      en: "Automatic Scribal Hand Identification"
       fr: Détection automatique des copistes
       pt: Detecção Automática de Copista
       it: Rilevamento automatico del copista
@@ -207,7 +207,7 @@ research_lines:
       ja: 合成手書きの生成
       ko: 합성 필기 생성
       ru: Генерация синтетического почерка
-      ar: جيل الكتابة اليدوية الاصطناعية
+      ar: توليد الكتابة اليدوية الاصطناعية
     description:
       es: "Creación de escritura manuscrita artificial mediante modelos generativos y redes neuronales."
       en: "Creation of artificial handwriting using generative models and neural networks."

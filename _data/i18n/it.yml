@@ -29,10 +29,10 @@ talk_types:
   invited: "Discorso su invito"
   communication: "Comunicazione orale"
   plenary: "Lezione plenaria"
-  panel: "Pannello"
+  panel: "Tavola rotonda"
   poster: "Poster"
-  workshop: "Officina"
-  keynote: "Nota chiave"
+  workshop: "Workshop"
+  keynote: "Conferenza magistrale"
 
 # Press types
 press_types:
@@ -49,7 +49,7 @@ view_citations: "Visualizza citazioni"
 citations: "citazioni"
 total_citations: "citazioni totali"
 cited_by_title: "Citato da"
-abstract_label: "Astratto"
+abstract_label: "Riassunto"
 view_achievements: "Visualizza risultati"
 hide_achievements: "Nascondi risultati"
 toggle_achievements: "Attiva/disattiva gli obiettivi"
@@ -58,12 +58,12 @@ toggle_achievements: "Attiva/disattiva gli obiettivi"
 publication_types:
   article: "Articolo"
   incollection: "Capitolo del libro"
-  inproceedings: "Atti"
+  inproceedings: "Contributo in atti di convegno"
   inbook: "Capitolo"
   book: "Libro"
   phdthesis: "Tesi di dottorato"
   mastersthesis: "Tesi di Master"
-  inpress: "Nella stampa"
+  inpress: "In corso di stampa"
   techreport: "Relazione tecnica"
   misc: "Varie"
   proceedings: "Atti"
@@ -71,6 +71,9 @@ publication_types:
   booklet: "Libretto"
   model: "Modello"
   project: "Progetto"
+  chapter: "Capitolo"
+  database: "Banca dati"
+  dataset: "Set di dati"
 
 # Publication text
 publication_text:
@@ -95,7 +98,7 @@ months:
 outreach:
   more_title: "Altri articoli e media"
   read: "Leggere"
-  watch: "Orologio"
+  watch: "Guarda"
   listen: "Ascoltare"
 language_selector: Selettore della lingua
 read_article: Leggi articolo

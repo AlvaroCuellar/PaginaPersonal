@@ -58,7 +58,7 @@ toggle_achievements: "Toggle achievements"
 publication_types:
   article: "Article"
   incollection: "Book Chapter"
-  inproceedings: "Proceedings"
+  inproceedings: "Conference paper"
   inbook: "Chapter"
   book: "Book"
   phdthesis: "PhD Thesis"
@@ -71,6 +71,9 @@ publication_types:
   booklet: "Booklet"
   model: "Model"
   project: "Project"
+  chapter: "Chapter"
+  database: "Database"
+  dataset: "Dataset"
 
 # Publication text
 publication_text:

@@ -20,10 +20,10 @@ section_title:
   fr: Sensibilisation
   pt: Divulgação
   it: Sensibilizzazione
-  de: Reichweite
+  de: Wissenschaftskommunikation
   zh: 外展
   ja: アウトリーチ
-  ko: 쭉 내밀다
+  ko: 학술 대중화
   ru: Информационно-пропагандистская деятельность
   ar: التوعية
 url_slug:
@@ -66,9 +66,9 @@ items:
       pt: Filologia Artificial
       it: Filologia artificiale
       de: Künstliche Philologie
-      zh: 人工语言学
-      ja: 人工言語学
-      ko: 인공 언어학
+      zh: 人工文献学
+      ja: 人工文献学
+      ko: 인공 문헌학
       ru: Искусственная филология
       ar: فقه اللغة الاصطناعية
     type: "article"
@@ -110,7 +110,7 @@ items:
       en: "Outreach article on the technical autonomy that generative artificial intelligence opens up for humanities research. It presents recent examples from Biblioteca Digital Prolope, TEXORO, and Thal-IA."
       fr: Article de sensibilisation sur l'autonomie technique qu'offre l'intelligence artificielle générative à la recherche en sciences humaines. Il présente des exemples récents de Biblioteca Digital Prolope, TEXORO et Thal-IA.
       pt: Artigo de divulgação sobre a autonomia técnica que a inteligência artificial generativa abre para a pesquisa em humanidades. Apresenta exemplos recentes da Biblioteca Digital Prolope, TEXORO e Thal-IA.
-      it: Articolo di divulgazione sull'autonomia tecnica che l'intelligenza artificiale generativa offre alla ricerca umanistica. It presents recent examples from Biblioteca Digital Prolope, TEXORO, and Thal-IA.
+      it: Articolo di divulgazione sull'autonomia tecnica che l'intelligenza artificiale generativa offre alla ricerca umanistica. Presenta esempi recenti tratti dalla Biblioteca Digital Prolope, da TEXORO e da Thal-IA.
       de: Outreach-Artikel über die technische Autonomie, die generative künstliche Intelligenz der geisteswissenschaftlichen Forschung eröffnet. Es präsentiert aktuelle Beispiele von Biblioteca Digital Prolope, TEXORO und Thal-IA.
       zh: 关于生成人工智能为人文研究开辟的技术自主权的外展文章。它介绍了 Biblioteca Digital Prolope、TEXORO 和 Thal-IA 的最新示例。
       ja: 生成人工知能が人文科学研究に切り開く技術的自律性に関するアウトリーチ記事。 Biblioteca Digital Prolope、TEXORO、および Thal-IA の最近の例を紹介します。
@@ -142,12 +142,12 @@ items:
       fr: Reportage diffusé sur Informe Semanal sur l'utilisation de l'intelligence artificielle et de l'imagerie spectrale pour étudier les manuscrits autographes de Lope de Vega. Avec Sònia Boadas et Álvaro Cuéllar (UAB).
       pt: Reportagem veiculada no Informe Semanal sobre o uso de inteligência artificial e imagens espectrais para estudar os manuscritos autógrafos de Lope de Vega. Apresentando Sònia Boadas e Álvaro Cuéllar (UAB).
       it: Servizio trasmesso su Informe Semanal sull'uso dell'intelligenza artificiale e dell'imaging spettrale per studiare i manoscritti autografi di Lope de Vega. Con Sònia Boadas e Álvaro Cuéllar (UAB).
-      de: Auf Informe Semanal wurde ein Beitrag über den Einsatz von künstlicher Intelligenz und Spektralbildgebung zur Untersuchung der Autogrammmanuskripte von Lope de Vega ausgestrahlt. Mit Sònia Boadas und Álvaro Cuéllar (UAB).
+      de: Auf Informe Semanal wurde ein Beitrag über den Einsatz von künstlicher Intelligenz und Spektralbildgebung zur Untersuchung der Autographe von Lope de Vega ausgestrahlt. Mit Sònia Boadas und Álvaro Cuéllar (UAB).
       zh: Informe Semanal 播出了有关使用人工智能和光谱成像来研究洛普·德·维加 (Lope de Vega) 亲笔手稿的专题报道。其中收录有 Sònia Boadas 和 Álvaro Cuéllar (UAB) 的作品。
-      ja: ロペ・デ・ベガのサイン原稿を研究するための人工知能とスペクトルイメージングの使用に関する特集がInforme Semanalで放映されました。ソニア・ボアダスとアルバロ・クエヤル（UAB）が出演。
-      ko: Lope de Vega의 사인 원고를 연구하기 위해 인공 지능과 스펙트럼 이미징을 사용하는 방법에 대해 Informe Semanal에서 방송되었습니다. Sònia Boadas와 Álvaro Cuéllar(UAB)가 출연합니다.
-      ru: На канале Informe Semanal был показан материал об использовании искусственного интеллекта и спектральной визуализации для изучения рукописей с автографами Лопе де Веги. В ролях Соня Боадас и Альваро Куэльяр (UAB).
-      ar: تم بث ميزة على قناة Informe Semanal حول استخدام الذكاء الاصطناعي والتصوير الطيفي لدراسة مخطوطات توقيع لوبي دي فيغا. يضم سونيا بواداس وألفارو كويلار (UAB).
+      ja: ロペ・デ・ベガの自筆写本を研究するための人工知能とスペクトルイメージングの使用に関する特集がInforme Semanalで放映されました。ソニア・ボアダスとアルバロ・クエヤル（UAB）が出演。
+      ko: 로페 데 베가의 자필 원고를 연구하기 위해 인공 지능과 스펙트럼 이미징을 사용하는 방법에 대해 Informe Semanal에서 방송되었습니다. Sònia Boadas와 Álvaro Cuéllar(UAB)가 출연합니다.
+      ru: На канале Informe Semanal был показан материал об использовании искусственного интеллекта и спектральной визуализации для изучения рукописей, написанных рукой Лопе де Веги. В ролях Соня Боадас и Альваро Куэльяр (UAB).
+      ar: تم بث ميزة على قناة Informe Semanal حول استخدام الذكاء الاصطناعي والتصوير الطيفي لدراسة مخطوطات لوبي دي فيغا المكتوبة بخط يده. يضم سونيا بواداس وألفارو كويلار (UAB).
     url: "https://www.rtve.es/play/videos/informe-semanal/aun-esconde-lope/16069618/"
     image: "/assets/images/outreach/lope.png"
 
@@ -175,9 +175,9 @@ items:
       pt: O prestigiado programa de atualidades da BBC Radio 4, The World Tonight, apresentou uma entrevista com Álvaro Cuéllar (UAB) sobre a redescoberta de La francesa Laura. O segmento explicou como a inteligência artificial ajudou a atribuir esta peça perdida a Lope de Vega, dentro de um dos principais programas de jornalismo cultural e científico do Reino Unido.
       it: Il prestigioso programma di attualità della BBC Radio 4, The World Tonight, ha presentato un'intervista con Álvaro Cuéllar (UAB) sulla riscoperta di La francesa Laura. Il segmento spiegava come l’intelligenza artificiale abbia contribuito ad attribuire questa opera perduta a Lope de Vega, all’interno di uno dei principali programmi del Regno Unito per il giornalismo culturale e scientifico.
       de: In der prestigeträchtigen aktuellen Nachrichtensendung The World Tonight von BBC Radio 4 gab es ein Interview mit Álvaro Cuéllar (UAB) über die Wiederentdeckung von La Francesa Laura. Der Abschnitt erläuterte, wie künstliche Intelligenz dazu beitrug, dieses verlorene Stück Lope de Vega zuzuschreiben, im Rahmen eines der führenden Programme für Kultur- und Wissenschaftsjournalismus Großbritanniens.
-      zh: BBC 广播四台著名的时事节目《今夜世界》对阿尔瓦罗·奎利亚尔 (UAB) 进行了采访，内容涉及 La francesa Laura 的重新发现。该片段解释了人工智能如何帮助将这场失利归因于英国领先的文化和科学新闻项目之一的洛普·德·维加(Lope de Vega)。
-      ja: BBCラジオ4の権威ある時事番組「ザ・ワールド・トゥナイト」では、ラ・フランセサ・ローラの再発見についてアルバロ・クエヤル氏（UAB）のインタビューが特集された。このコーナーでは、英国を代表する文化的および科学的ジャーナリズム プログラムの 1 つにおいて、人工知能がこの失われたプレーをロペ デ ベガのせいにするのにどのように役立ったかを説明しました。
-      ko: BBC Radio 4의 명망 높은 시사 프로그램 The World Tonight에서는 La francesa Laura의 재발견에 관해 Álvaro Cuéllar(UAB)와의 인터뷰를 특집으로 다루었습니다. 이 세그먼트에서는 인공 지능이 영국의 문화 및 과학 저널리즘을 위한 주요 프로그램 중 하나인 Lope de Vega의 잃어버린 연극을 어떻게 귀속시키는 데 도움이 되었는지 설명했습니다.
+      zh: BBC 广播四台著名的时事节目《今夜世界》对阿尔瓦罗·奎利亚尔 (UAB) 进行了采访，内容涉及 La francesa Laura 的重新发现。节目介绍了人工智能如何帮助研究人员确认这部未刊剧作出自洛佩·德·维加之手。
+      ja: BBCラジオ4の権威ある時事番組「ザ・ワールド・トゥナイト」では、ラ・フランセサ・ローラの再発見についてアルバロ・クエヤル氏（UAB）のインタビューが特集された。このコーナーでは、人工知能が、この未刊行の戯曲をロペ・デ・ベガの作品と特定するうえでどのように役立ったかを紹介しました。
+      ko: BBC Radio 4의 명망 높은 시사 프로그램 The World Tonight에서는 La francesa Laura의 재발견에 관해 Álvaro Cuéllar(UAB)와의 인터뷰를 특집으로 다루었습니다. 이 코너에서는 인공지능이 이 미간행 희곡을 로페 데 베가의 작품으로 밝히는 데 어떤 역할을 했는지 소개했습니다.
       ru: В престижной программе о текущих событиях BBC Radio 4 «Мир сегодня вечером» было опубликовано интервью с Альваро Куэльяром (UAB) о новом открытии «Французской Лауры». В этом сегменте объяснялось, как искусственный интеллект помог приписать эту утраченную пьесу Лопе де Веге в рамках одной из ведущих британских программ культурной и научной журналистики.
       ar: تضمن برنامج الشؤون الجارية المرموق على راديو بي بي سي 4 The World Tonight مقابلة مع ألفارو كويلار (UAB) حول إعادة اكتشاف La francesa Laura. وأوضح هذا المقطع كيف ساعد الذكاء الاصطناعي في نسب هذه المسرحية المفقودة إلى لوبي دي فيغا، ضمن أحد البرامج الرائدة في المملكة المتحدة للصحافة الثقافية والعلمية.
     url: "https://www.podchaser.com/podcasts/the-world-tonight-56081/episodes/the-biggest-public-sector-stri-162316712/transcript"
@@ -221,7 +221,7 @@ items:
       es: "Álvaro Cuéllar: «Poder recuperar una obra del fénix de los ingenios supone un regalo para el patrimonio hispánico»"
       en: "Álvaro Cuéllar: “Recovering a Work by the Phoenix of Wits Is a Gift to Hispanic Heritage”"
       fr: "Álvaro Cuéllar: « Récupérer une œuvre du Phénix de l'esprit est un cadeau pour le patrimoine hispanique »"
-      pt: 'Álvaro Cuéllar: “Recuperar uma obra da Fênix do Raciocínio é um presente para a herança hispânica”'
+      pt: 'Álvaro Cuéllar: “Recuperar uma obra do «Fénix de los Ingenios» é um presente para a herança hispânica”'
       it: "Álvaro Cuéllar: “Recuperare un'opera della Fenice dell'ingegno è un dono al patrimonio ispanico”"
       de: 'Álvaro Cuéllar: „Die Wiedergewinnung eines Werks des Phönix des Geistes ist ein Geschenk an das hispanische Erbe“'
       zh: 阿尔瓦罗·奎利亚尔：“恢复智慧凤凰的作品是对西班牙遗产的一份礼物”
@@ -352,9 +352,9 @@ items:
       pt: Exposição 'Lope e o Teatro da Idade de Ouro Espanhola'
       it: Mostra 'Lope e il teatro dell'età d'oro spagnola'
       de: Ausstellung „Lope und das Theater des spanischen Goldenen Zeitalters“
-      zh: 展览“洛普与西班牙黄金时代的剧院”
-      ja: 展覧会「ロペとスペイン黄金時代の劇場」
-      ko: 전시회 '로페와 스페인 황금시대의 극장'
+      zh: 展览“洛普与西班牙黄金时代戏剧”
+      ja: 展覧会「ロペとスペイン黄金世紀の演劇」
+      ko: 전시회 '로페와 스페인 황금기 연극'
       ru: Выставка «Лопе и театр Золотого века Испании»
       ar: معرض "لوبي ومسرح العصر الذهبي الإسباني"
     type: "article"
@@ -367,9 +367,9 @@ items:
       pt: Participação na exposição Lope e o Teatro da Idade de Ouro Espanhola do BNE, apresentando um dendrograma estilométrico criado por Álvaro Cuéllar e Germán Vega.
       it: Partecipazione alla mostra BNE Lope e il teatro dell'età dell'oro spagnola, con un dendrogramma stilometrico creato da Álvaro Cuéllar e Germán Vega.
       de: Teilnahme an der BNE-Ausstellung „Lope und das Theater des Goldenen Zeitalters Spaniens“ mit einem stilometrischen Dendrogramm von Álvaro Cuéllar und Germán Vega.
-      zh: 参加 BNE 展览《洛佩与西班牙黄金时代的剧院》，展出由 Álvaro Cuéllar 和 Germán Vega 创作的风格树状图。
-      ja: BNE の展覧会「ロペとスペイン黄金時代の劇場」に参加。アルバロ・クエヤルとジェルマン・ベガが作成したスタイロメーター樹形図が展示されています。
-      ko: Álvaro Cuéllar와 Germán Vega가 제작한 문체 덴드로그램을 선보이는 BNE 전시회 Lope와 스페인 황금 시대의 극장에 참여합니다.
+      zh: 参加 BNE 展览《洛佩与西班牙黄金时代戏剧》，展出由 Álvaro Cuéllar 和 Germán Vega 创作的风格树状图。
+      ja: BNE の展覧会「ロペとスペイン黄金世紀の演劇」に参加。アルバロ・クエヤルとジェルマン・ベガが作成した文体計量分析による樹形図が展示されています。
+      ko: Álvaro Cuéllar와 Germán Vega가 제작한 문체 덴드로그램을 선보이는 BNE 전시회 Lope와 스페인 황금기 연극에 참여합니다.
       ru: Участие в выставке BNE «Лопе и театр золотого века Испании», где представлена ​​стилометрическая дендрограмма, созданная Альваро Куэльяром и Херманом Вегой.
       ar: المشاركة في معرض BNE Lope ومسرح العصر الذهبي الإسباني، الذي يعرض مخططًا شجريًا أسلوبيًا أنشأه ألفارو كويلار وجيرمان فيجا.
     url: "https://www.descubrirelarte.es/2018/12/26/las-claves-del-teatro-del-siglo-de-oro.html"
