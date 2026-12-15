@@ -45,17 +45,17 @@ section_title:
   ru: Публикации
   ar: المنشورات
 citation_timeline_subtitle:
-  es: "(Excluyendo autocitas)"
-  en: "(Excluding self-citations)"
-  fr: "(Hors autocitations)"
-  pt: "(Excluindo autocitações)"
-  it: "(Escluse le autocitazioni)"
-  de: "(Ohne Selbstzitate)"
-  zh: "（不含自引）"
-  ja: "（自己引用を除く）"
-  ko: "(자기 인용 제외)"
-  ru: "(без самоцитирований)"
-  ar: "(باستثناء الاستشهادات الذاتية)"
+  es: "(Sin autocitas de Álvaro Cuéllar)"
+  en: "(Excluding self-citations by Álvaro Cuéllar)"
+  fr: "(Hors autocitations d’Álvaro Cuéllar)"
+  pt: "(Sem autocitações de Álvaro Cuéllar)"
+  it: "(Escluse le autocitazioni di Álvaro Cuéllar)"
+  de: "(Ohne Selbstzitate von Álvaro Cuéllar)"
+  zh: "（不含 Álvaro Cuéllar 的自引）"
+  ja: "（Álvaro Cuéllar 本人による自己引用を除く）"
+  ko: "(Álvaro Cuéllar의 자기 인용 제외)"
+  ru: "(без самоцитирований Альваро Куэльяра)"
+  ar: "(باستثناء الاستشهادات الذاتية لألبارو كويّار)"
 url_slug:
   es: "publicaciones"
   en: "publications"
@@ -438,6 +438,7 @@ publications:
 
 
       - "Chapinal-Heras, Diego, and Carlos Díaz-Sánchez. “A Review of AI Applications in Human Sciences Research.” Digital Applications in Archaeology and Cultural Heritage, vol. 30, 2023, e00288."
+      - "Ferrer Valls, Teresa, et al. CATCOM. Base de datos de comedias mencionadas en la documentación teatral (1540–1700). Universitat de València."
 
 
 
@@ -617,6 +618,7 @@ publications:
       - "Pinche, Ariane, et al. “CATMuS-Medieval: Consistent Approaches to Transcribing ManuScripts.” Digital Humanities–DH2024, 2024."
 
       - "Ripoll Cervera, Juan Enrique. Inteligencia artificial e incunables poéticos: creación de un modelo extendido de transcripción automática. Tesis doctoral, Universidad de Alicante, 2024. Discusión de Coloso Español en pp. 132, 136 y 467; enlace al modelo en p. 132, nota 207."
+      - "Ripoll Cervera, Enrique. Inteligencia artificial e incunables poéticos: un modelo de transcripción automática. Coord. Anna Peirats. Valencia, Ultreia, 2024. ISBN 978-84-128605-7-3."
       - "Ceballos Viro, Álvaro. “Unveiling private anthologies: exploring lay readers’ poetic repertoire.” Póster científico, IGEL Conference 2024, 2024. Uso de Coloso Español para la transcripción de cinco antologías manuscritas."
       - "Fradejas Rueda, José Manuel. “El Coloso español.” 7PartidasDigital. Edición crítica digital de las Siete Partidas, 19 de diciembre de 2023. DOI: 10.58079/vemr."
 
@@ -917,6 +919,7 @@ publications:
       ru: С помощью стилометрических методов анализируется корпус из 2800 пьес Золотого века Испании, чтобы выделить авторский отпечаток Кларамонте и определить надежный репертуар. Результаты связывают драматурга с 39 пьесами и 7 пьесами о таинстве Евхаристии (autos sacramentales), подтверждают установленные атрибуции («De lo vivo a lo pintado», «Deste agua no beberé», «La infelice Dorotea» и др.) и подкрепляют недавние атрибуции, такие как «La estrella de Sevilla» и «Tan largo me lo fiáis».
       ar: تم تحليل مجموعة مكونة من 2800 مسرحية من العصر الذهبي الإسباني باستخدام تقنيات قياس الأسلوب لعزل بصمة تأليف كلارامونتي وتحديد مرجع موثوق. تربط النتائج الكاتب المسرحي بـ 39 مسرحية و7 مسرحيات عن سرّ القربان (autos sacramentales)، وتؤكد صحة النسب الثابتة (De lo vivo a lo pintado، Deste agua no beberé، La infelice Dorotea، من بين آخرين)، وتدعم الإسنادات الحديثة مثل La estrella de Sevilla وTan largo me lo fiáis.
     cited_by:
+      - "González Martínez, Javier J. «Andrés de Claramonte (1626-2026). 400 años de la muerte en Madrid del responsable del mito de don Juan». En Madrid en el teatro del Siglo de Oro. Madrid, Comunidad de Madrid, 2026, pp. 92–109. ISBN 978-84-451-4261-5."
       - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
       - "Vélez Sainz, Julio. «Edición y puesta en escena de “El sitio de Bredá”: de la atribución a Calderón a “Bredá: un dedo que apunta a un mapa” (2024) de José María Esbec». Anuario Calderoniano, vol. 19, 2026, pp. 147–163."
 
@@ -1061,6 +1064,7 @@ publications:
 
       - "Barrocal, Jorge Ferreira. “Edición crítica de la Relación del nacimiento del nuevo infante y de la muerte de la reina nuestra señora, de Claramonte.” Dicenda: Estudios de lengua y literatura españolas, no. 41, 2023, pp. 75–97."
       - "Salucio del Poyo, Damián. El rey muerto. Edición crítica y anotada de C. George Peale; introducción de Christopher B. Weimer. Santa Barbara: eHumanista, 2023."
+      - "Ferrer Valls, Teresa, et al. CATCOM. Base de datos de comedias mencionadas en la documentación teatral (1540–1700). Universitat de València."
 
 
     
@@ -1387,9 +1391,14 @@ publications:
 
       - "Rodríguez Nicolás, Sergio. “Juan de Zabaleta, autor de El pleito del demonio con la Virgen (I).” Librosdelacorte.es, núm. 32, 2026, pp. 387–407. DOI: 10.15366/ldc2026.18.32.018."
       - "Vega García-Luengos, Germán. “La mujer por fuerza”, una comedia atribuida a Tirso de Molina que reclama la incorporación al repertorio de Lope de Vega. Anuario Lope de Vega. Texto, literatura, cultura, vol. 32, 2026."
+      - "Sáez, Adrián J. “Fénix diplomático: embajadas y embajadores en el teatro de Lope de Vega.” RILCE. Revista de Filología Hispánica, vol. 41, núm. 2, 2025, pp. 786–815. DOI: 10.15581/008.41.2.786-815."
+      - "Romera Castillo, José. “La inteligencia artificial, una herramienta más para la literatura y el teatro.” En José Romera Castillo (ed.), Literatura, teatro e inteligencia artificial. Madrid: Editorial Verbum, 2025, pp. 9–41. ISBN 979-13-7018-057-7."
       - "Fernández García, Laura. “Testimonio único y voluntad de autor. A propósito de algunas comedias póstumas de Lope de Vega.” En Luigi Giuliani y Victoria Pineda (eds.), «No tendrás otros textos»: editar testimonios únicos del teatro del Siglo de Oro. Actas del XVIII Taller Internacional de Estudios Textuales. Rassegna iberistica, vol. 45, 2025."
 
       - "Sobrón Tauber, Guadalupe. “Un nuevo Lope que nos sigue hablando: sobre la puesta escénica de La francesa Laura.” Reseñas/CeLeHis, año 11, no. 31, agosto 2024, ISSN 2362-5031, pp. 99–105."
+      - "Romera Castillo, José. «Literatura y teatro en la aldea global con la inteligencia artificial al fondo». Boletín de la Academia de Buenas Letras de Granada, núm. 23, 2024, pp. 165–180."
+      - "Velasco Sainz, Adrián. «La francesa Laura: un inesperado Lope de senectud». El Boletín de Olmedo Clásico, núm. 7, julio de 2024, pp. 1–4."
+      - "Resta, Ilaria. “Investigaciones sobre el teatro del Siglo de Oro en el trienio 2020–2023: balance y perspectivas.” Aureae Litterae Ovetenses: Actas del XIII Congreso de la AISO, 2024, pp. 217–235."
 
       - "Lope de Vega. El saber puede dañar. Edición de Pedro Conde Parrado. En Comedias. Parte XXIII (2 vols.). Coord. Fernando Rodríguez-Gallego. Madrid: Gredos, 2024. ISBN 978-84-249-4113-0."
       - "Bracciale, Milena. “Reseñas en Proscenio XVII. Teatro del Mundo.” Reseñas/CeLeHis, año 11, no. 31, agosto 2024, ISSN 2362-5031, pp. 60–62."
@@ -1500,7 +1509,7 @@ publications:
   - id: "istae"
     type: "database"
     title: "ISTAE: Impresos sueltos del teatro antiguo español"
-    authors: ["Alejandra Ulla Lorenzo", "Elena Martínez Carro", "Isabel Hernando Morata", "Concepción María Jiménez Fernández", "Szilvia Szmuk-Tanenbaum", "Álvaro Cuéllar", "Paula Casariego Castiñeira", "Guillermo Gómez Sánchez-Ferrer", "María Dolores Sánchez García", "Abraham Madroñal Durán", "Óscar García Fernández", "Germán Vega García-Luengos", "Débora Vaccari", "Pilar Egoscozábal Carrasco", "Marta Vizcaíno Ruíz", "Juan Udadondo Alegre", "Candela Iglesias Balsa", "Katerina Vaiopoulos", "Fernando Rodríguez-Gallego", "Ane Zapatero Molinuevo", "Elena Muñoz Rodríguez"]
+    authors: ["Alejandra Ulla Lorenzo", "Elena Martínez Carro", "Isabel Hernando Morata", "Concepción María Jiménez Fernández", "Szilvia Szmuk-Tanenbaum", "Paula Casariego Castiñeira", "Guillermo Gómez Sánchez-Ferrer", "María Dolores Sánchez García", "Abraham Madroñal Durán", "Óscar García Fernández", "Álvaro Cuéllar", "Germán Vega García-Luengos", "Débora Vaccari", "Pilar Egoscozábal Carrasco", "Marta Vizcaíno Ruíz", "Juan Udadondo Alegre", "Candela Iglesias Balsa", "Katerina Vaiopoulos", "Fernando Rodríguez-Gallego", "Ane Zapatero Molinuevo", "Elena Muñoz Rodríguez"]
     year: "2022–actualidad"
     url: "http://istae.uv.es"
     thumbnail: "/assets/images/pubs/istae.png"
@@ -1517,9 +1526,21 @@ publications:
       ru: Интегрированная база данных испанского классического театра, в которой собраны и описаны отдельные издания пьес Золотого века Испании. ISTAE централизует информацию, разбросанную по различным каталогам и архивам, облегчая консультации и изучение театрального наследия Золотого века с помощью открытых цифровых ресурсов.
       ar: قاعدة بيانات متكاملة للمسرح الكلاسيكي الإسباني تجمع وتصف الطبعات المسرحية المنفردة من العصر الذهبي الإسباني. تقوم ISTAE بمركزية المعلومات المنتشرة عبر مختلف الفهارس والمحفوظات، مما يسهل التشاور ودراسة التراث المسرحي للعصر الذهبي من خلال الموارد الرقمية المفتوحة.
     cited_by:
+      - "Belzarena, Diego, Seginus Mowlavi, Gregory Randall, Jean-Michel Morel, Paula Casariego Castiñeira y Alejandra Ulla Lorenzo. Early Modern Spanish Theatre Chapbooks. Zenodo, versión 2.1, 2026. DOI: 10.5281/zenodo.23986393."
+      - "Bonet Ponce, Clara. «Calderón en hojas sueltas: sus relaciones de comedia a través de los catálogos de menudencias de Laborda (Valencia, 1760–1772) y de dos imprentas cordobesas (1794–1826)». Cuadernos de Estudios del Siglo XVIII, 36, 2026, pp. 263–288. DOI: 10.17811/cesxviii.36.2026.263-288."
+      - "Belzarena, Diego, Seginus Mowlavi, Paula Casariego Castiñeira, Alejandra Ulla Lorenzo, Gregory Randall y Jean-Michel Morel. «Theatre Chapbooks At Scale: A Statistical Comparative Analysis of Typography». En Document Analysis and Recognition – ICDAR 2026. Lecture Notes in Computer Science, vol. 16974, Springer, publicación en línea, 2026, pp. 435–451. DOI: 10.1007/978-3-032-36039-7_26."
+      - "Ruano de la Haza, José María. «Sueltas: Text, Space, Performance». Comedias Sueltas USA, Essays, 2026."
+      - "García Fernández, Óscar. “Adscripción de nuevas comedias sueltas inexploradas al taller de imprenta de Simón Fajardo.” Diablotexto Digital, vol. 18, 2026, e33778, pp. 1–21."
       - "Sánchez García, María Dolores. «Una propuesta para la identificación de las ediciones de las “comedias sueltas” del siglo XVIII: el abandono de la “ese larga” y la sustitución del acento grave por el acento agudo». Hipogrifo. Revista de Literatura y Cultura del Siglo de Oro, vol. 14, núm. 1, 2026, pp. 819–832. DOI: 10.13035/H.2026.14.01.50."
       - "García Fernández, Óscar. “Nuevos avances en la adscripción tipográfica de algunos impresos sueltos de Rojas Zorrilla.” Janus. Estudios sobre el Siglo de Oro, núm. 15, 2026. DOI: 10.17979/janus.2026.15.12916."
+      - "Sánchez-Hernández, Sara. “La transmisión textual de la comedia colaborada Enfermar con el remedio: una aproximación.” Cuadernos para la Investigación de la Literatura Hispánica, núm. 51, 2025, pp. 243–268."
+      - "Fiore, Arianna, ed. Tres entremeses famosos, a modo de comedia, de entretenimiento, de Pedro Ordóñez de Ceballos. Florencia: Società Editrice Fiorentina, 2025. DOI: 10.35948/DILEF/978-88-6032-806-9."
+      - "Vega García-Luengos, Germán. El teatro español del siglo XVII en la imprenta: un estado de la cuestión y perspectivas. En Comedias Sueltas USA, Essays, 2025."
+      - "Rodríguez Nicolás, Sergio. “Una nueva comedia colaborada para Juan de Zabaleta: la primera jornada de Los triunfos de José.” eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 470–484."
       - "Casariego Castiñeira, Paula. “Los impresos sueltos teatrales del tomo CD.122.514 de la Biblioteca Nacional Universitaria de Estrasburgo: noticia bibliográfica.” Janus, núm. 14, 2025."
+      - "Hernando Morata, Isabel. «La tradición textual de Mudarse por mejorarse de Juan Ruiz de Alarcón en su transmisión impresa». Atalanta, 12.2, 2024, pp. 94–117. DOI: 10.14643/122D."
+      - "Ulla Lorenzo, Alejandra, y Óscar García Fernández. «La investigación sobre el teatro áureo en el siglo XXI: el proyecto ISTAE». En Rafael González Cañal y Almudena García González (coords.), Los clásicos en la escena del siglo XXI. XLVI Jornadas de Teatro Clásico, Almagro. Ediciones de la Universidad de Castilla-La Mancha, 2024, pp. 173–197."
+      - "Boadas, Sònia. Literatura áurea y Humanidades Digitales: un trienio de constante progresión (2020-2023). Aureae Litterae Ovetenses: Actas del XIII Congreso de la AISO, 2024, pp. 153-172."
 
       - "Castiñeira, Paula Casariego. “De sueltas y Escogidas: una iniciativa editorial olvidada del librero Luis Lamarca.” Revista de Filología Española, vol. 104, no. 2, 2024, pp. 1364–1364."
       - "Demattè, Claudia, Arantxa Llàcer, y Marco Presotto. Imprenta y literatura española en los siglos XVI y XVII: de las periferias al centro. Vol. 38, Edizioni Ca’ Foscari, 2024."
@@ -1558,6 +1579,7 @@ publications:
     cited_by:
       # Cita detectada por alerta de Google Académico del 14-12-2026; pendiente de cotejo en el capítulo original.
       - "Roquain, Alexandre. «Los ciclos naturales en El leal criado de Lope de Vega». En Carlos Brito Díaz, Christophe Couderc, Claudine Marion-Andrès y Philippe Meunier (eds.), El primer teatro de Lope desde el tablado: nuevas lecturas. Estudios ofrecidos a Milagros Torres. Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 195–210."
+      - "Mandujano, Marisol. Reseña de Alba Carmona, Guillermo Gómez Sánchez-Ferrer y Blanca Santos de la Morena (eds.), Lope después de Lope. Su difusión y fortuna, de la Fama póstuma a nuestros días. Signos Literarios, vol. 22, núm. 44, 2026, pp. 196–203. DOI: 10.24275/slit.v22n44.09."
       - "Pineda, Victoria. «“Vivos afectos del alma”: lágrimas, pathos y persuasión en el teatro español del Siglo de Oro». En Claudia Jacobi (ed.), Historia de las lágrimas en la literatura española (de la Edad Media al siglo XVIII). Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 253–309."
       - "Fernández Rodríguez, Natalia. «Juana de Austria del lienzo a la escena. Visualidad y estrategias metateatrales en La hija de Carlos V». Studia Aurea, vol. 20, 2026 (en prensa)."
       - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
@@ -1587,6 +1609,8 @@ publications:
       - "Casariego Castiñeira, Paula. Una suelta desconocida de «El monstruo de los jardines» y la transmisión textual de la comedia. Anuario Calderoniano, vol. 18, 2025, pp. 305–330."
 
       - "Hernández González, Laura. “El robo de las sabinas: una comedia en busca de (más) autores.” eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 319–333."
+      - "Horna Romero, Martin, y Roxana Perca Chagua. «Quinquenio de la aplicación de la inteligencia artificial en la archivística: una revisión sistemática en revistas académicas». BiD, núm. 54, 2025, art. 2. DOI: 10.1344/biD2025.54.02."
+      - "Salas Ruiz, María. “Construyendo el futuro desde los archivos: papel de la academia en la evolución de la formación archivística en Costa Rica después de 35 años de la Ley 7202.” Revista del Archivo Nacional, vol. 89, 2025."
 
       - "González Escudero, Irene. “Rojas Zorrilla en colaboración: el caso de También tiene el sol menguante.” eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 260–275."
 
@@ -1810,6 +1834,7 @@ publications:
       - "Guillén Arnáiz, Cristina; y Emilio Vivó Capdevila. ¿Cómo crear documentos digitales a partir de libros que no están digitalizados? La digitalización y algunas de sus herramientas: CamScanner, Scan Tailor y Transkribus. En Clara Isabel Martínez Cantón, Rocío Ortuño Casanova y Antonio Huertas Morales (coords.), Las humanidades digitales en la enseñanza de las literaturas hispánicas: aplicaciones prácticas. Berlín: Peter Lang, 2023, pp. 43–84. ISBN 978-3-631-90806-8."
       - "Vega García-Luengos, Germán. “Los problemas de autoría en el teatro del Siglo de Oro: la ayuda digital para su detección y remedio.” Archiletras Científica, vol. IX, verano 2023, pp. 67–84. ISBN 978-84-09-51655-1."
       - "Sánchez-Salido, Eva; Antonio Menta; y Ana García-Serrano. “Seeking Information in Spanish Historical Newspapers: The Case of Diario de Madrid (18th and 19th Centuries).” DHQ: Digital Humanities Quarterly, vol. 4, 2023."
+      - "Ley-Garrido, Álvaro. “Reseña de La francesa Laura, edición de Álvaro Cuéllar y Germán Vega García-Luengos.” Cincinnati Romance Review, vol. 54, otoño 2023, pp. 69–71."
 
 
     
@@ -1839,6 +1864,7 @@ publications:
       ar: نموذج تم تدريبه على 2,757,908 كلمة، وهو قادر على نسخ وتحديث مطبوعات العصر الذهبي الإسباني بدقة تصل إلى 96.90%. وهي متاحة لمجتمع البحث وتستخدم على نطاق واسع في مشاريع النسخ الأرشيفية والمكتبية.
     cited_by:
       - "Echavarria, Andres. “Aplicación de HTR a la transcripción de impresos antiguos y manuscritos.” En Maria José Afanador Llach y Nicolás Vaughan (eds.), Ctrl+F: Texto, archivo e interpretación en entornos digitales, Bogotá: Universidad de los Andes, 2026, pp. 268–313. ISBN 978-628-7903-08-1. HAL: hal-05631466."
+      - "Peralta, Alberto. “Implementing AI in the National Library of Spain: The ETSO Project and Stylometric Analysis of Golden Age Theatre.” En Ines Mergel y Carsten Schmidt (eds.), AI Innovations in Public Services: The Case of National Libraries. Cham: Springer, 2026, pp. 135–150."
       - "Romero, Martin Horna; y Roxana Perca Chagua. “Quinquenio de la aplicación de la inteligencia artificial en la archivística: una revisión sistemática en revistas académicas.” BiD, vol. 54, no. 2, 2025."
       - "Vega García-Luengos, Germán. Más evidencias y consideraciones sobre la controvertida «Segunda parte de comedias» de Tirso de Molina. En Guillermo Serés, Bienvenido Morros y Laura Fernández (eds.), No importa. Homenaje a Francisco Rico. Bellaterra: Centro para la Edición de los Clásicos Españoles, Universitat Autònoma de Barcelona, 2025, pp. 1037–1055."
       - "Rubiera, Javier; y Alejandro García-Reidy (eds.). El teatro en el teatro: dos comedias sobre San Ginés, actor. Alemania: Edition Reichenberger, 2024. (Teatro del Siglo de Oro. Ediciones Críticas, 238). ISBN 9783967280616."
@@ -1897,6 +1923,7 @@ publications:
       - "Menta Garuz, Antonio. “Exploring Artificial Intelligence Techniques in the Digital Humanities Domain: From Authorship Verification to Automatic Sentence Simplification.” Tesis doctoral, Universidad Nacional de Educación a Distancia, 2024. Evaluación del modelo en p. 62."
       - "Vega García-Luengos, Germán. “Para la delimitación del repertorio de comedias auténticas de Lope: confirmaciones de autoría y nuevas atribuciones desde la estilometría (II).” Anuario Lope de Vega. Texto, literatura, cultura, vol. 29, 2023, pp. 469–544."
       - "Vega García-Luengos, Germán. “Los problemas de autoría en el teatro del Siglo de Oro: la ayuda digital para su detección y remedio.” Archiletras Científica, vol. IX, verano 2023, pp. 67–84. ISBN 978-84-09-51655-1."
+      - "Sánchez-Salido, Eva, Antonio Menta y Ana García-Serrano. «Seeking Information in Spanish Historical Newspapers: The Case of Diario de Madrid (18th and 19th Centuries)». Digital Humanities Quarterly, vol. 17, núm. 4, 2023."
 
 
 
@@ -1935,6 +1962,7 @@ publications:
 
       - "Alviti, Roberta. “Un singular caso de amistad: El mejor amigo, el muerto.” En Marcella Trambaioli y Debora Vaccari (eds.), Ir y quedarse y con quedar partirse: relaciones literarias entrañables: ensayos dedicados a Stefano Arata. Madrid: Visor Libros, 2026, pp. 13–56. (Biblioteca filológica hispana, 316). ISBN 979-13-87745-16-5."
       - "González Cañal, Rafael; María Luisa Lobato; y Almudena García González. El teatro áureo en colaboración. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 136–144. ISSN-e 1540-5877."
+      - "Campión Larumbe, Miguel. Posibles aplicaciones de la estilometría a la investigación de los métodos de colaboración en las comedias de varios ingenios. eHumanista, vol. 61, 2025, pp. 200–210."
 
       - "Ruiz Urbón, Cristina. Aplicación de la lingüística forense a los estudios de atribución de autoría literaria. Principios teóricos, metodológicos y conclusivos. Signa: Revista de la Asociación Española de Semiótica, nº 34, 2025, pp. 543-568."
 
@@ -1985,6 +2013,7 @@ publications:
       - "Ruiz Urbón, Cristina. Aplicación de los fundamentos de la lingüística forense a los estudios de autoría literaria: La cárcel de Sevilla y Los romances, dos entremeses atribuidos a Miguel de Cervantes Saavedra. Tesis doctoral, Universidad de Valladolid, 2022."
       - "Campión Larumbe, Miguel. “Métodos de colaboración en las comedias de varios ingenios: el caso de El mejor amigo, el muerto.” Philobiblion: Revista de literaturas hispánicas, núm. 14, 2021, pp. 57–74."
       - "García Pérez, Marcos, and Víctor Sierra Matute. “Formas de sociabilidad literaria: siglos XVI y XVII.” Philobiblion: Revista de literaturas hispánicas, vol. 14, 2021, pp. 7–20."
+      - "Ferrer Valls, Teresa, et al. CATCOM. Base de datos de comedias mencionadas en la documentación teatral (1540–1700). Universitat de València."
 
 
 
@@ -2053,12 +2082,16 @@ publications:
       - "Echavarria, Andres. “Aplicación de HTR a la transcripción de impresos antiguos y manuscritos.” En Maria José Afanador Llach y Nicolás Vaughan (eds.), Ctrl+F: Texto, archivo e interpretación en entornos digitales, Bogotá: Universidad de los Andes, 2026, pp. 268–313. ISBN 978-628-7903-08-1. HAL: hal-05631466."
       - "Pérez de Montalbán, Juan. El caballero del Febo, ed. crítica de Rocío Alonso Medel. Alicante: Biblioteca Virtual Miguel de Cervantes, 2026. (Colección Teatro Caballeresco, 4). ISBN 978-84-1143-922."
       - "Peralta, Alberto. “Implementing AI in the National Library of Spain: The ETSO Project and Stylometric Analysis of Golden Age Theatre.” En Ines Mergel y Carsten Schmidt (eds.), AI Innovations in Public Services: The Case of National Libraries. Cham: Springer, 2026, pp. 135–150."
+      - "Vega García-Luengos, Germán. “La mujer por fuerza”, una comedia atribuida a Tirso de Molina que reclama la incorporación al repertorio de Lope de Vega. Anuario Lope de Vega. Texto, literatura, cultura, vol. 32, 2026."
 
 
       - "Medina Díaz, María. Una aproximación textual a la comedia Las Auroras de Sevilla. Trabajo Fin de Grado, Universidad de Sevilla, 2025."
 
       - "Santana Bustamante, Carmen. La Santa Táez atribuida a Rojas Zorrilla y la de Enríquez Gómez: edición crítica, estudio y análisis comparativo. Tesis doctoral, Universidad de Castilla-La Mancha, 2025."
       - "Fiore, Arianna, ed. Tres entremeses famosos, a modo de comedia, de entretenimiento, de Pedro Ordóñez de Ceballos. Florencia: Società Editrice Fiorentina, 2025. DOI: 10.35948/DILEF/978-88-6032-806-9."
+      - "González Cañal, Rafael; María Luisa Lobato; y Almudena García González. El teatro áureo en colaboración. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 136–144. ISSN-e 1540-5877."
+      - "Rodríguez Nicolás, Sergio. “Una nueva comedia colaborada para Juan de Zabaleta: la primera jornada de Los triunfos de José.” eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 470–484."
+      - "Vega García-Luengos, Germán. “La autoría de Solo el piadoso es mi hijo. Detectores digitales y analógicos para no dejarse confundir por los propios dramaturgos.” eHumanista, vol. 61, 2025, pp. 549–560."
 
 
 
@@ -2074,6 +2107,7 @@ publications:
 
 
       - "Vega García-Luengos, Germán. “La cara oculta del repertorio de Alarcón. Propuestas de incorporación de dos comedias nuevas: El vencido vencedor y La lealtad en la traición.” Edad de Oro, vol. 43, 2024, pp. 31–92. DOI: 10.15366/edadoro2024.43.002."
+      - "Jauhiainen, Tommi. “Data Availability and Evaluation Reproducibility for Automatic Date Detection in Texts, a Survey.” Digital Humanities in the Nordic and Baltic Countries Publications, vol. 6, núm. 1, 2024. DOI: 10.5617/dhnbpub.11511."
 
       - "Toro Nader, Mariana. Arqueología digital: en busca del archivo perdido. Anuario AC/E de cultura digital, año 2024, págs. 57–69. (Ejemplar dedicado a: Focus: análisis internacional sobre el uso de las lenguas minoritarias en la cultura digital). ISSN 2952-525X."
       - "Demattè, Claudia. Humanidades digitales y motivos caballerescos: sinergia entre los estudios teatrales y la base de datos MeMoRam. En Gema Cienfuegos Antelo et al. (coords.), Un caballero para Olmedo: homenaje al profesor Germán Vega García-Luengos. Valladolid: Ediciones Universidad de Valladolid, 2024, pp. 287–295."
@@ -2111,11 +2145,13 @@ publications:
 
 
       - "Salucio del Poyo, Damián. El rey muerto. Edición crítica y anotada de C. George Peale; introducción de Christopher B. Weimer. Santa Barbara: eHumanista, 2023."
+      - "Ley-Garrido, Álvaro. “Reseña de La francesa Laura, edición de Álvaro Cuéllar y Germán Vega García-Luengos.” Cincinnati Romance Review, vol. 54, otoño 2023, pp. 69–71."
       - "Merino Recalde, David. El sistema de personajes de las comedias urbanas de Lope de Vega. Propuesta metodológica y posibilidades del análisis de redes sociales para el estudio del teatro del Siglo de Oro. Trabajo de Fin de Máster, Universidad Nacional de Educación a Distancia, 2022."
       - "Hernández Tornero, Celio. Investigaciones sobre la transmisión, recepción y tradición cultural de La dama boba: del manuscrito autógrafo a la era digital. Tesis doctoral, Universitat Autònoma de Barcelona, 2022."
       - "Alonso Medel, Rocío. Modalidades hagiográficas: comedias de Juan Pérez de Montalbán (1601–1638) y atribuidas. Tesis doctoral, Universidad Complutense de Madrid, 2022."
 
       - "Vaccari, Débora. “El segundo Moisés, San Froilán.” Confluencia, vol. 38, no. 1, 2022, pp. 207–219. Colorado State University."
+      - "Palacios Larrosa, Miriam. Martín Peláez o la redención del cobarde: vicisitudes de una figura cidiana en el teatro áureo. Tesis doctoral, Universidad de Zaragoza, 2022."
 
 
 
@@ -2225,11 +2261,17 @@ publications:
       - "García-Reidy, Alejandro. Una comedia en colaboración desatendida y el sitio de Barcelona (1651–1652): El padrino de su afrenta. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 242–259."
 
       - "Rodríguez Nicolás, Sergio. Una nueva comedia colaborada para Juan de Zabaleta: la primera jornada de Los triunfos de José. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 470–484."
+      - "Vega García-Luengos, Germán. “La autoría de Solo el piadoso es mi hijo. Detectores digitales y analógicos para no dejarse confundir por los propios dramaturgos.” eHumanista, vol. 61, 2025, pp. 549–560."
+      - "Hernández González, Laura. “El robo de las sabinas: una comedia en busca de (más) autores.” eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 319–333."
 
       - "González Cañal, Rafael; María Luisa Lobato; y Almudena García González. El teatro áureo en colaboración. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 136–144. ISSN-e 1540-5877."
 
       - "López Lorenzo, Cipriano. “«Suceso en menos de seis horas»: un plan de comedia inédito de Fernando de la Torre Farfán.” Revista de Filología Española, vol. 105, núm. 2, 2025."
       - "Campión Larumbe, Miguel. Posibles aplicaciones de la estilometría a la investigación de los métodos de colaboración en las comedias de varios ingenios. eHumanista, vol. 61, 2025, pp. 200–210."
+      - "Depizzolatti, Ana Terra; y Manoel Mourivaldo Santiago-Almeida. Transkribus no fazer filológico: um relato de experiência. LaborHistórico, vol. 11, no. 2, 2025, e66189. DOI: 10.24206/lh.v11i2.66189. ISSN 2359-6910."
+      - "Horna Romero, Martin, y Roxana Perca Chagua. «Quinquenio de la aplicación de la inteligencia artificial en la archivística: una revisión sistemática en revistas académicas». BiD, núm. 54, 2025, art. 2. DOI: 10.1344/biD2025.54.02."
+      - "Salas Ruiz, María. “Construyendo el futuro desde los archivos: papel de la academia en la evolución de la formación archivística en Costa Rica después de 35 años de la Ley 7202.” Revista del Archivo Nacional, vol. 89, 2025."
+      - "Chihaia, Matei. «Literatura y datos. Oportunidades y desafíos de la filología digital». En Miguel Dalmaroni (dir.), Investigación y literatura. Proyectos, tradiciones y problemas de método. Ediciones UNL y EDULP, 2025, pp. 169–189. ISBN 978-987-749-485-3."
 
       - "Gilabert Viciana, Gaston. El teatro de Moreto en colaboración: constantes y variables métricas. eHumanista: Journal of Iberian Studies, vol. 61, 2025, pp. 276–289."
 
@@ -2311,6 +2353,14 @@ publications:
       - "Sánchez Galano, Alba (ed.). Quiero y no saben que quiero. Biblioteca Digital MANOS, 2025. Análisis estilométrico en pp. 1–2 y referencias bibliográficas en p. 5."
       - "Menta Garuz, Antonio. “Exploring Artificial Intelligence Techniques in the Digital Humanities Domain: From Authorship Verification to Automatic Sentence Simplification.” Tesis doctoral, Universidad Nacional de Educación a Distancia, 2024. Referencia bibliográfica en p. 126."
       - "Alonso Medel, Rocío. Reseña de Juan Pérez de Montalbán, Obras. Segundo tomo de comedias. Volumen 2.4, ed. general María Moya, eds. Davinia Rodríguez Ortega, Mónica García Quintero y Claudia Demattè. Anuario Lope de Vega. Texto, literatura, cultura, vol. 30, 2024, pp. 482–488. DOI: 10.5565/rev/anuariolopedevega.528."
+      - "Mergel, Ines, Carsten Schmidt, Anna-Lea Schumann y Justus Kühler (eds.). D3.2 Digital Transformation and ICT v2.0. Informe de investigación del proyecto europeo LibrarIN (Horizon Europe, n.º 101061516), 2024, pp. 23–25 y 40–42."
+      - "Calderón de la Barca, Pedro; edición crítica de Paula Casariego Castiñeira. Las armas de la hermosura. Madrid–Frankfurt: Iberoamericana / Vervuert, 2024, 252 pp."
+      - "Resta, Ilaria. “Sobre la composición de «La manganilla de Melilla»: una propuesta de datación.” Edad de Oro, vol. 43, 2024, pp. 113–126."
+      - "Velasco Sainz, Adrián. «La francesa Laura: un inesperado Lope de senectud». El Boletín de Olmedo Clásico, núm. 7, julio de 2024, pp. 1–4."
+      - "Bazzaco, Stefano. “Revolucionar el acceso al patrimonio librario: los sistemas de HTR entre humanidades digitales y ciencia de la información.” Philologia Hispalensis, vol. 38, no. 2, 2024, pp. 59–77."
+      - "Martínez Cantón, Clara Isabel, y Rocío Ortuño Casanova. “¿Qué son las humanidades digitales y qué pintan en el aula de literatura en español?” Las humanidades digitales en la enseñanza de las literaturas hispánicas: aplicaciones prácticas, editado por Clara I. Martínez Cantón, Rocío Ortuño Casanova y Antonio Huertas Morales, Peter Lang, 2024, pp. 9-22."
+      - "Vega García-Luengos, Germán. Un falso encuentro entre Cervantes y Lope en el Quijote: fórmula y propósito del auto Las cortes de la muerte. En Alba Carmona, Blanca Santos de la Morena y Guillermo Gómez Sánchez-Ferrer (coords.), Lope después de Lope: su difusión y fortuna, de 'La fama póstuma' a nuestros días. Kassel: Edition Reichenberger, 2024, pp. 77–94. ISBN 978-3-96728-065-4."
+      - "Cantero Herrera, Cristina. La lingüística forense y los ciberdelitos: el amor en redes y las redes del amor en la era de la IA. Trabajo de fin de grado en Filología Hispánica, Universidad de Sevilla, 2024."
 
 
 
@@ -2466,6 +2516,9 @@ publications:
 
       - "Guzmán Reyes, Rafael Marcelino. “Guardianes digitales. La IA al servicio del legado cultural.” En Guadalupe Salazar González (coord.), Desarrollo y conservación del patrimonio cultural-natural en el contexto neoliberal y nuevas tecnologías. Universidad Autónoma de San Luis Potosí, 2024, pp. 307–333. Referencias a “La Inteligencia Artificial al rescate del Siglo de Oro” y ETSO en p. 312, notas 16–17."
       - "Ferreira Barrocal, Jorge. “La paciencia en la fortuna: una obra de Claramonte erróneamente atribuida a Lope de Vega.” Anuario Lope de Vega, vol. 29, 2023, pp. 199–223."
+      - "Cavadas Docampo, Miguel, y Pablo Gamallo. «Automatic Authorship Attribution in the Work of Tirso de Molina». arXiv:2304.00363, 2023."
+      - "Sánchez-Salido, Eva, Antonio Menta y Ana García-Serrano. «Seeking Information in Spanish Historical Newspapers: The Case of Diario de Madrid (18th and 19th Centuries)». Digital Humanities Quarterly, vol. 17, núm. 4, 2023."
+      - "Ley-Garrido, Álvaro. “Reseña de La francesa Laura, edición de Álvaro Cuéllar y Germán Vega García-Luengos.” Cincinnati Romance Review, vol. 54, otoño 2023, pp. 69–71."
       - "Resta, Ilaria. La textura tragicómica en los dramas de Lope inspirados en las novelle de Giraldi Cinzio. Revista de Filología Románica, vol. 40, 2023, pp. 59–69."
       - "Ferrer Valls, Teresa, y Ariadna Fuertes Seder. “Fundamentos y ampliación de la federación de bases de datos sobre teatro clásico español ASODAT (segunda fase).” Hipogrifo: Revista de Literatura y Cultura del Siglo de Oro, vol. 11, no. 1, 2023, pp. 15–37."
 
@@ -2588,6 +2641,7 @@ publications:
       - "Salucio del Poyo, Damián. El rey muerto. Edición crítica y anotada de C. George Peale; introducción de Christopher B. Weimer. Santa Barbara: eHumanista, 2023."
       - "Lora, Ángela. “¿Sueñan los androides con Lope de Vega?” Desiderata, núm. 22, 2023, pp. 16–23."
       - "Merino Recalde, David. El sistema de personajes de las comedias urbanas de Lope de Vega. Propuesta metodológica y posibilidades del análisis de redes sociales para el estudio del teatro del Siglo de Oro. Trabajo de Fin de Máster, Universidad Nacional de Educación a Distancia, 2022."
+      - "Palacios Larrosa, Miriam. Martín Peláez o la redención del cobarde: vicisitudes de una figura cidiana en el teatro áureo. Tesis doctoral, Universidad de Zaragoza, 2022."
 
 
 
@@ -2770,3 +2824,4 @@ publications:
 
 
       - "Cavadas Docampo, Miguel. Estrategias de atribución automática de autoría aplicadas al teatro de Tirso de Molina. Dir. Pablo Gamallo Otero. Universidade de Santiago de Compostela, 2018. Traballo de Fin de Grao en Lingua e Literatura Españolas."
+      - "Ferrer Valls, Teresa, et al. CATCOM. Base de datos de comedias mencionadas en la documentación teatral (1540–1700). Universitat de València."
