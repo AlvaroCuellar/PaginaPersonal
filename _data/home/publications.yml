@@ -45,17 +45,17 @@ section_title:
   ru: Публикации
   ar: المنشورات
 citation_timeline_subtitle:
-  es: "(Sin autocitas de Álvaro Cuéllar)"
-  en: "(Excluding self-citations by Álvaro Cuéllar)"
-  fr: "(Hors autocitations d’Álvaro Cuéllar)"
-  pt: "(Sem autocitações de Álvaro Cuéllar)"
-  it: "(Escluse le autocitazioni di Álvaro Cuéllar)"
-  de: "(Ohne Selbstzitate von Álvaro Cuéllar)"
-  zh: "（不含 Álvaro Cuéllar 的自引）"
-  ja: "（Álvaro Cuéllar 本人による自己引用を除く）"
-  ko: "(Álvaro Cuéllar의 자기 인용 제외)"
-  ru: "(без самоцитирований Альваро Куэльяра)"
-  ar: "(باستثناء الاستشهادات الذاتية لألبارو كويّار)"
+  es: "(Excluyendo autocitas)"
+  en: "(Excluding self-citations)"
+  fr: "(Hors autocitations)"
+  pt: "(Excluindo autocitações)"
+  it: "(Escluse le autocitazioni)"
+  de: "(Ohne Selbstzitate)"
+  zh: "（不含自引）"
+  ja: "（自己引用を除く）"
+  ko: "(자기 인용 제외)"
+  ru: "(без самоцитирований)"
+  ar: "(باستثناء الاستشهادات الذاتية)"
 url_slug:
   es: "publicaciones"
   en: "publications"
