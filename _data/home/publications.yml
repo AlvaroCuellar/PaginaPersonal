@@ -186,12 +186,12 @@ publications:
     title: "Size Does Matter, But Asymmetrically: Training and Test Length Effects on Stylometric Authorship Attribution"
     authors: ["Álvaro Cuéllar"]
     publication: "Studia Aurea"
-    volume:
+    volume: "20"
     number:
-    pages:
-    year: "en prensa"
-    url:
-    thumbnail: "/assets/images/pubs/prensa.png"
+    pages: "251-267"
+    year: 2026
+    url: "https://doi.org/10.5565/rev/studiaaurea.706"
+    thumbnail: "/assets/images/pubs/sizematters.jpg"
     abstract:
       es: "El artículo analiza cómo la longitud textual afecta a la atribución estilométrica en teatro del Siglo de Oro. Muestra que acortar el texto que se desea atribuir perjudica más que reducir el corpus de entrenamiento, por lo que los textos muy breves resultan especialmente problemáticos."
       en: "The article analyzes how text length affects stylometric attribution in Spanish Golden Age theatre. It shows that shortening the text to be attributed is more harmful than reducing the training corpus, making very short texts especially problematic."
@@ -358,7 +358,7 @@ publications:
       ar: يتم تطبيق قياس الأسلوب على تأريخ مسرحيات العصر الذهبي الإسباني، وذلك باستخدام مخطوطات توقيع مؤرخة من تأليف لوبي دي فيغا. يُظهر تحليل الكلمات والمفردات والفئات النحوية وجود علاقة بين الأسلوب والتسلسل الزمني، مع متوسط ​​خطأ يبلغ ±5 سنوات، وقد تم تخفيضه إلى ±4 في مجموعة أكبر، مما يؤكد إمكانية هذه التقنية في تقدير تواريخ التكوين.
     cited_by:
       - "Guerrero Enterría, Arturo. «Inteligencia artificial aplicada a grafos: una propuesta metodológica en el proyecto EuQu». Revista de Humanidades Digitales, 2026."
-      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
+      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
       - "Gilabert, Gaston. «“Aquesa gravedad maravillosa”: El ganso de oro como laboratorio de versificación en los márgenes del Arte nuevo». En Carlos Brito Díaz, Christophe Couderc, Claudine Marion-Andrès y Philippe Meunier (eds.), El primer teatro de Lope desde el tablado: nuevas lecturas. Estudios ofrecidos a Milagros Torres. Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 163–194."
       - "Vélez Sainz, Julio. «Edición y puesta en escena de “El sitio de Bredá”: de la atribución a Calderón a “Bredá: un dedo que apunta a un mapa” (2024) de José María Esbec». Anuario Calderoniano, vol. 19, 2026, pp. 147–163."
       - "Escudero, Irene G. «Calderón de la Barca y Rojas Zorrilla, colaboradores en la comedia “Troya abrasada”». Anuario Calderoniano, vol. 19, 2026, pp. 205–230."
@@ -921,7 +921,7 @@ publications:
       ar: تم تحليل مجموعة مكونة من 2800 مسرحية من العصر الذهبي الإسباني باستخدام تقنيات قياس الأسلوب لعزل بصمة تأليف كلارامونتي وتحديد مرجع موثوق. تربط النتائج الكاتب المسرحي بـ 39 مسرحية و7 مسرحيات عن سرّ القربان (autos sacramentales)، وتؤكد صحة النسب الثابتة (De lo vivo a lo pintado، Deste agua no beberé، La infelice Dorotea، من بين آخرين)، وتدعم الإسنادات الحديثة مثل La estrella de Sevilla وTan largo me lo fiáis.
     cited_by:
       - "González Martínez, Javier J. «Andrés de Claramonte (1626-2026). 400 años de la muerte en Madrid del responsable del mito de don Juan». En Madrid en el teatro del Siglo de Oro. Madrid, Comunidad de Madrid, 2026, pp. 92–109. ISBN 978-84-451-4261-5."
-      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
+      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
       - "Vélez Sainz, Julio. «Edición y puesta en escena de “El sitio de Bredá”: de la atribución a Calderón a “Bredá: un dedo que apunta a un mapa” (2024) de José María Esbec». Anuario Calderoniano, vol. 19, 2026, pp. 147–163."
 
       - "Rodríguez Nicolás, Sergio. “Juan de Zabaleta, autor de El pleito del demonio con la Virgen (I).” Librosdelacorte.es, núm. 32, 2026, pp. 387–407. DOI: 10.15366/ldc2026.18.32.018."
@@ -1583,8 +1583,8 @@ publications:
       - "Mandujano, Marisol. Reseña de Alba Carmona, Guillermo Gómez Sánchez-Ferrer y Blanca Santos de la Morena (eds.), Lope después de Lope. Su difusión y fortuna, de la Fama póstuma a nuestros días. Signos Literarios, vol. 22, núm. 44, 2026, pp. 196–203. DOI: 10.24275/slit.v22n44.09."
       - "Ferreira Barrocal, Jorge. «Las quintillas de León Marchante a propósito de una almendrada mal hecha: unas reflexiones». Etiópicas. Revista de Letras Renacentistas, 22 (2026), pp. 209–229. DOI: 10.33776/EUHU/eti.v22.9730."
       - "Pineda, Victoria. «“Vivos afectos del alma”: lágrimas, pathos y persuasión en el teatro español del Siglo de Oro». En Claudia Jacobi (ed.), Historia de las lágrimas en la literatura española (de la Edad Media al siglo XVIII). Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 253–309."
-      - "Fernández Rodríguez, Natalia. «Juana de Austria del lienzo a la escena. Visualidad y estrategias metateatrales en La hija de Carlos V». Studia Aurea, vol. 20, 2026 (en prensa)."
-      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
+      - "Fernández Rodríguez, Natalia. «Juana de Austria del lienzo a la escena. Visualidad y estrategias metateatrales en La hija de Carlos V». Studia Aurea, vol. 20, 2026, pp. 181–199. DOI: 10.5565/rev/studiaaurea.692."
+      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
       - "Pacheco Martínez, Irene. Reescritura y traducción del teatro calderoniano en el contexto fundacional de la dramaturgia nacional alemana. Tesis doctoral, Universitat de València, 2025."
       - "Blanco Campos, Félix. «Entre la autoparodia y la crítica velada al sistema nobiliario: una aproximación a los figurones de Alonso de Castillo Solórzano». Edad de Oro, vol. 45, 2026, pp. 145–160. DOI: 10.15366/edadoro2026.45.007."
       - "Escudero, Irene G. «Calderón de la Barca y Rojas Zorrilla, colaboradores en la comedia “Troya abrasada”». Anuario Calderoniano, vol. 19, 2026, pp. 205–230."
@@ -2076,7 +2076,7 @@ publications:
       ru: CETSO - это базовый корпус ETSO, включающий около 3000 пьес Золотого века Испании, модернизированных и нормализованных для стилометрического анализа. Он объединяет общедоступные, исследовательские и автоматически расшифрованные тексты, созданные с помощью Transkribus. Он представляет собой крупнейший сравнительный корпус испанского театра раннего Нового времени на испанском языке.
       ar: CETSO هي المجموعة الأساسية لـ ETSO، مع حوالي 3000 مسرحية من العصر الذهبي الإسباني تم تحديثها وتطبيعها للتحليل الأسلوبي. فهو يجمع بين النصوص العامة والبحثية والنصوص المكتوبة تلقائيًا والتي تم إنتاجها باستخدام Transkribus. وهو يشكل أكبر مجموعة مقارنة للمسرح الإسباني الحديث المبكر باللغة الإسبانية.
     cited_by:
-      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
+      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
       - "Crivellari, Daniele. Una nueva aportación para el estudio del teatro áureo de tema caballeresco. Aureae Litterae Ovetenses: Actas del XIII Congreso de la AISO, 2024, pp. 269-284."
       - "Escudero, Irene G. «Calderón de la Barca y Rojas Zorrilla, colaboradores en la comedia “Troya abrasada”». Anuario Calderoniano, vol. 19, 2026, pp. 205–230."
 
@@ -2213,7 +2213,7 @@ publications:
       - "Vega García-Luengos, Germán. «Una nueva comedia demanda la paternidad de Lope de Vega: El platero del cielo acoge episodios de la tradición hagiográfica de San Eloy iniciada en Rouen». En Carlos Brito Díaz, Christophe Couderc, Claudine Marion-Andrès y Philippe Meunier (eds.), El primer teatro de Lope desde el tablado: nuevas lecturas. Estudios ofrecidos a Milagros Torres. Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 69–88. DOI: 10.31819/9783693560167-005."
       - "Cuenca Corrales, Laura. «Pecado y redención de Magdalena en La mejor enamorada, la Magdalena (c. 1610)». En Jean Christian Egoavil Ríos, Julián Mauricio Gómez Ocampo y Carlos Mata Induráin (eds.), «Carpe viam». Actas del XV Congreso Internacional Jóvenes Investigadores Siglo de Oro (JISO 2025). Pamplona: Servicio de Publicaciones de la Universidad de Navarra, 2026, pp. 83–93. https://hdl.handle.net/10171/127122."
       - "Gilabert, Gaston. «La Comèdia de santa Bàrbara del Rector de Vallfogona a la llum de l’Arte Nuevo». Zeitschrift für Katalanistik, vol. 39, 2026, pp. 29–49. DOI: 10.46586/ZfK.2026.29-49."
-      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026 (en prensa)."
+      - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
       - "Truan Aguirre, Elena. El saco de Amberes: estudio crítico, edición y traducción. Tesis doctoral, Universidad de Salamanca, 2025."
       - "Gilabert, Gaston. «“Aquesa gravedad maravillosa”: El ganso de oro como laboratorio de versificación en los márgenes del Arte nuevo». En Carlos Brito Díaz, Christophe Couderc, Claudine Marion-Andrès y Philippe Meunier (eds.), El primer teatro de Lope desde el tablado: nuevas lecturas. Estudios ofrecidos a Milagros Torres. Madrid–Frankfurt: Iberoamericana–Vervuert, 2026, pp. 163–194."
       - "Vélez Sainz, Julio. «Edición y puesta en escena de “El sitio de Bredá”: de la atribución a Calderón a “Bredá: un dedo que apunta a un mapa” (2024) de José María Esbec». Anuario Calderoniano, vol. 19, 2026, pp. 147–163."
