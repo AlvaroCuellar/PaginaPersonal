@@ -1631,7 +1631,7 @@ publications:
       - "Vega García-Luengos, Germán. “La mujer por fuerza”, una comedia atribuida a Tirso de Molina que reclama la incorporación al repertorio de Lope de Vega. Anuario Lope de Vega. Texto, literatura, cultura, vol. 32, 2026."
 
 
-      - "Pérez de Montalbán, Juan. El caballero del Febo, ed. crítica de Rocío Alonso Medel. Alicante: Biblioteca Virtual Miguel de Cervantes, 2026. (Colección Teatro Caballeresco, 4). ISBN 978-84-1143-922."
+      - "Pérez de Montalbán, Juan. El caballero del Febo, ed. crítica de Rocío Alonso Medel. Alicante: Biblioteca Virtual Miguel de Cervantes, 2026. (Colección Teatro Caballeresco, 4). ISBN 978-84-1143-922-0."
 
       - "Zabaleta, Juan de; Francisco de Rojas Zorrilla; y Pedro Calderón de la Barca. La más hidalga hermosura, en Almudena García González, Sergio Rodríguez Nicolás, Óscar García Fernández y José Vicente Salido López (eds.), Comedias áureas de varios ingenios. Tomo III, Cuenca, Ediciones de la Universidad de Castilla-La Mancha, 2026."
       - "Rojas Zorrilla, Francisco de; y Pedro Calderón de la Barca. Troya abrasada, en Almudena García González, Sergio Rodríguez Nicolás, Óscar García Fernández y José Vicente Salido López (eds.), Comedias áureas de varios ingenios. Tomo III, Cuenca, Ediciones de la Universidad de Castilla-La Mancha, 2026."
@@ -2107,14 +2107,20 @@ publications:
       ru: CETSO - это базовый корпус ETSO, включающий около 3000 пьес Золотого века Испании, модернизированных и нормализованных для стилометрического анализа. Он объединяет общедоступные, исследовательские и автоматически расшифрованные тексты, созданные с помощью Transkribus. Он представляет собой крупнейший сравнительный корпус испанского театра раннего Нового времени на испанском языке.
       ar: CETSO هي المجموعة الأساسية لـ ETSO، مع حوالي 3000 مسرحية من العصر الذهبي الإسباني تم تحديثها وتطبيعها للتحليل الأسلوبي. فهو يجمع بين النصوص العامة والبحثية والنصوص المكتوبة تلقائيًا والتي تم إنتاجها باستخدام Transkribus. وهو يشكل أكبر مجموعة مقارنة للمسرح الإسباني الحديث المبكر باللغة الإسبانية.
     cited_by:
+      - "Peale, C. George y Maria Francesca Patano (eds.). La romera de Santiago, de Luis Vélez de Guevara. Edición crítica y anotada digital. Alicante, Biblioteca Virtual Miguel de Cervantes, 2026. Uso de CETSO en p. 72, fig. 2."
       - "Escudero, Irene G. «Usos y relecturas del personaje de Caín en el teatro del Siglo de Oro». Hipogrifo. Revista de literatura y cultura del Siglo de Oro, vol. 14, núm. 2, 2026, pp. 815–825. DOI: 10.13035/H.2026.14.02.55."
       - "Escudero, Irene G. «De un yerro nacen mil. Una comedia inédita atribuida a Andrés de Claramonte». Studia Aurea, vol. 20, 2026, pp. 269–299. DOI: 10.5565/rev/studiaaurea.701."
+      - "Claramonte y Corroy, Andrés de. El rey don Pedro en Madrid. Edición, introducción, cotejos y notas de Fernando Cantalapiedra Erostarbe; prólogo de Germán Vega García-Luengos. Alicante: Biblioteca Virtual Miguel de Cervantes, 2024. ISBN 978-84-1143-983-1. Referencia a CETSO en p. 74."
+      - "Vega García-Luengos, Germán. Lope de Vega y la comedia en colaboración. Un replanteamiento novedoso. Hipogrifo: Revista de Literatura y Cultura del Siglo de Oro, vol. 12, no. 1, 2024, pp. 105–142. Uso de CETSO en p. 108."
+      - "Enríquez Gómez, Antonio. El obispo de Crobia, san Estanislao. Edición crítica, prólogo y notas de Sergio Rodríguez Nicolás. Alicante: Biblioteca Virtual Miguel de Cervantes, 2024. ISBN 978-84-1143-945-9. Uso de CETSO al inicio del prólogo (p. 9 del PDF)."
       - "Crivellari, Daniele. Una nueva aportación para el estudio del teatro áureo de tema caballeresco. Aureae Litterae Ovetenses: Actas del XIII Congreso de la AISO, 2024, pp. 269-284."
       - "Escudero, Irene G. «Calderón de la Barca y Rojas Zorrilla, colaboradores en la comedia “Troya abrasada”». Anuario Calderoniano, vol. 19, 2026, pp. 205–230."
+      - "Vega García-Luengos, Germán. Para la delimitación del repertorio de comedias auténticas de Lope: confirmaciones de autoría y nuevas atribuciones desde la estilometría (II). Anuario Lope de Vega: Texto, literatura, cultura, vol. 29, 2023, pp. 469–544. Uso de CETSO en pp. 473–474."
+      - "Rosete Niño, Pedro. La gran Torre del Orbe. Edición crítica de Paula Casariego Castiñeira. Alicante: Biblioteca Virtual Miguel de Cervantes, 2023. ISBN 978-84-1143-982-4. Uso de CETSO en p. 3 de la introducción."
+      - "Enríquez Gómez, Antonio. La montañesa de Burgos. Edición crítica, prólogo y notas de Sergio Rodríguez Nicolás. Alicante: Biblioteca Virtual Miguel de Cervantes, 2023. ISBN 978-84-1143-719-6. Uso de CETSO en p. 5 del prólogo."
 
 
       - "Echavarria, Andres. “Aplicación de HTR a la transcripción de impresos antiguos y manuscritos.” En Maria José Afanador Llach y Nicolás Vaughan (eds.), Ctrl+F: Texto, archivo e interpretación en entornos digitales, Bogotá: Universidad de los Andes, 2026, pp. 268–313. ISBN 978-628-7903-08-1. HAL: hal-05631466."
-      - "Pérez de Montalbán, Juan. El caballero del Febo, ed. crítica de Rocío Alonso Medel. Alicante: Biblioteca Virtual Miguel de Cervantes, 2026. (Colección Teatro Caballeresco, 4). ISBN 978-84-1143-922."
       - "Peralta, Alberto. “Implementing AI in the National Library of Spain: The ETSO Project and Stylometric Analysis of Golden Age Theatre.” En Ines Mergel y Carsten Schmidt (eds.), AI Innovations in Public Services: The Case of National Libraries. Cham: Springer, 2026, pp. 135–150."
       - "Vega García-Luengos, Germán. “La mujer por fuerza”, una comedia atribuida a Tirso de Molina que reclama la incorporación al repertorio de Lope de Vega. Anuario Lope de Vega. Texto, literatura, cultura, vol. 32, 2026."
 
@@ -2240,6 +2246,8 @@ publications:
       ru: Цифровой портал, предоставляющий открытый доступ к стилометрическому анализу более 3000 пьес Золотого века Испании. Это проект, которому автор посвятил больше всего времени в последние годы, и который стал одним из наиболее широко используемых ресурсов среди исследователей в этой области.
       ar: بوابة رقمية توفر وصولاً مفتوحًا إلى التحليلات الأسلوبية لأكثر من 3000 مسرحية من العصر الذهبي الإسباني. إنه المشروع الذي خصص له المؤلف معظم وقته في السنوات الأخيرة وأصبح أحد المصادر الأكثر استخدامًا بين الباحثين في هذا المجال.
     cited_by:
+      - "Peale, C. George y Maria Francesca Patano (eds.). La romera de Santiago, de Luis Vélez de Guevara. Edición crítica y anotada digital. Alicante, Biblioteca Virtual Miguel de Cervantes, 2026."
+      - "Pérez de Montalbán, Juan. El caballero del Febo, ed. crítica de Rocío Alonso Medel. Alicante: Biblioteca Virtual Miguel de Cervantes, 2026. (Colección Teatro Caballeresco, 4). ISBN 978-84-1143-922-0."
       - "Peale, C. George y Javier J. González Martínez (eds.). Los novios de Hornachuelos, de Luis Vélez de Guevara. Edición crítica y anotada digital. Alicante, Biblioteca Virtual Miguel de Cervantes, 2026."
       - "Escudero, Irene G. «Usos y relecturas del personaje de Caín en el teatro del Siglo de Oro». Hipogrifo. Revista de literatura y cultura del Siglo de Oro, vol. 14, núm. 2, 2026, pp. 815–825. DOI: 10.13035/H.2026.14.02.55."
       - "López Lorenzo, Cipriano. «“El esclavo de Israel”: una comedia de transición entre los borradores de Torre Farfán». Hipogrifo. Revista de literatura y cultura del Siglo de Oro, vol. 14, núm. 2, 2026, pp. 875–888. DOI: 10.13035/H.2026.14.02.59."
@@ -2289,6 +2297,7 @@ publications:
       - "Castrillo Alaguero, Javier. “De Mira a Moreto: ecos de Cautela contra cautela en El mejor amigo, el rey.” Anuario de Estudios Filológicos, vol. 48, 2025, pp. 25–47."
       - "Otero Romero, Adelia. La escenografía en la obra donjuanesca. Un análisis comparativo de la espacialidad entre El burlador de Sevilla y No hay deuda que no se pague y convidado de piedra. Trabajo Fin de Máster, Universidad de Sevilla, 2025."
       - "García Reidy, Alejandro. “Andrés de Claramonte, «El rey don Pedro en Madrid», ed. Fernando Cantalapiedra Erostarbe, prólogo de Germán Vega García-Luengos.” Anuario Lope de Vega. Texto, literatura, cultura, vol. 31, 2025, pp. 231–238."
+      - "Gómez Sánchez-Ferrer, Guillermo. «Parcos en promesas y largos en obras»: las aportaciones del Boletín de la Biblioteca de Menéndez Pelayo al estudio de Lope de Vega. Boletín de la Biblioteca de Menéndez Pelayo, vol. 95, 2019, pp. 195–222. Mención a EstilometríaTSO en p. 210."
 
       - "Casariego Castiñeira, Paula. “Los impresos sueltos teatrales del tomo CD.122.514 de la Biblioteca Nacional Universitaria de Estrasburgo: noticia bibliográfica.” Janus, núm. 14, 2025."
       - "Fiore, Arianna, ed. Tres entremeses famosos, a modo de comedia, de entretenimiento, de Pedro Ordóñez de Ceballos. Florencia: Società Editrice Fiorentina, 2025. DOI: 10.35948/DILEF/978-88-6032-806-9."
