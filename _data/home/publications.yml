@@ -86,6 +86,20 @@ featured_ids:
   
 publications:
 
+  - id: "texorohipogrifo"
+    type: "inpress"
+    title: "TEXORO: un buscador textual para la literatura del Siglo de Oro"
+    authors:
+      - "Álvaro Cuéllar"
+    publication: "Hipogrifo. Revista de literatura y cultura del Siglo de Oro"
+    year: 2027
+    url:
+    thumbnail: "/assets/images/pubs/prensa.png"
+    abstract:
+      es: "El artículo presenta TEXORO, un buscador que permite consultar más de 50 millones de palabras en obras de teatro, prosa y poesía del Siglo de Oro. Describe cómo se amplió el corpus de ETSO mediante la transcripción automática y explica las búsquedas avanzadas, los filtros por autor y por datos bibliográficos y la exportación de resultados."
+      en: "The article introduces TEXORO, a search engine covering more than 50 million words of Spanish Golden Age drama, prose and poetry. It describes how automated transcription helped expand the ETSO corpus and explains advanced searches, author and bibliographic filters, and the export of results."
+    cited_by:
+
   - id: "avila"
     type: "inpress"
     title: "La singularidad estilométrica de Gaspar de Ávila: indicios para la ampliación de su corpus teatral"
