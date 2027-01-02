@@ -1588,6 +1588,28 @@ publications:
       - "Lorenzo, Alejandra Ulla, y Paula Casariego Castiñeira. “Sobre falsas atribuciones y duplicidad de títulos en el teatro calderoniano: Haz bien y guárdate o La confusión de un jardín.” Studia Aurea, vol. 16, 2022, pp. 229–259."
       - "García-Reidy, Alejandro, Ramón Valdés Gázquez y Germán Vega García-Luengos. “Una nueva edición (¿princeps?) de El castigo sin venganza.” Anuario Lope de Vega. Texto, literatura, cultura, vol. 27, 2021, pp. 270–329. DOI: 10.5565/rev/anuariolopedevega.414."
 
+  - id: "biteso"
+    type: "database"
+    title: "BITESO: Biblioteca digital del Teatro del Siglo de Oro"
+    authors: ["Álvaro Cuéllar", "Germán Vega García-Luengos"]
+    year: "2026–actualidad"
+    url: "https://etso.es/biteso"
+    thumbnail: "/assets/images/pubs/etso.png"
+    abstract:
+      es: "Biblioteca de acceso abierto que reúne textos del Siglo de Oro procedentes, en su mayoría, de transcripciones automáticas de impresos y manuscritos antiguos."
+      en: "Open-access library of Spanish Golden Age texts, most of them automatically transcribed from early printed books and manuscripts."
+      fr: "Bibliothèque en libre accès de textes du Siècle d’or espagnol, issus pour la plupart de la transcription automatique d’imprimés et de manuscrits anciens."
+      pt: "Biblioteca de acesso aberto de textos do Século de Ouro espanhol, na sua maioria transcritos automaticamente a partir de impressos e manuscritos antigos."
+      it: "Biblioteca ad accesso aperto di testi del Siglo de Oro spagnolo, ricavati per lo più dalla trascrizione automatica di stampe e manoscritti antichi."
+      de: "Frei zugängliche Bibliothek mit Texten des spanischen Goldenen Zeitalters, die größtenteils automatisch aus alten Drucken und Handschriften transkribiert wurden."
+      zh: "开放获取的西班牙黄金时代文本库，大部分文本由早期印刷本和手稿自动转录而成。"
+      ja: "スペイン黄金世紀のテキストを公開する電子図書館。大半は古い印刷物と写本から自動翻刻されたものです。"
+      ko: "스페인 황금시대의 문헌을 공개하는 디지털 도서관으로, 대부분의 텍스트는 옛 인쇄본과 필사본을 자동 전사한 것입니다."
+      ru: "Открытая библиотека текстов испанского Золотого века, полученных преимущественно путём автоматической транскрипции старопечатных изданий и рукописей."
+      ar: "مكتبة مفتوحة الوصول لنصوص العصر الذهبي الإسباني، نُسخ معظمها آليًا من مطبوعات ومخطوطات قديمة."
+    cited_by:
+      - "Laskaris, Paola. «“Un pastor soldado / las armas tomó”: del cayado a las armas en el romancero nuevo». Historias Fingidas, núm. 14, 2026, pp. 7–44. DOI: 10.13136/2284-2667/1876."
+
   - id: "texoro"
     type: "database"
     title: "TEXORO: Textos del Siglo de Oro"
