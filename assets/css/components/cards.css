@@ -1288,3 +1288,12 @@ body.modal-open .featured-carousel {
         font-size: var(--text-base);
     }
 }
+
+/* Las capturas de los buscadores incluyen el título y los contadores. */
+.pub-thumb-grid[src$="/biteso-2027.png"],
+.pub-thumb-grid[src$="/texoro-2027.png"] {
+    object-fit: contain;
+    height: auto;
+    max-width: 193px;
+    align-self: center;
+}
