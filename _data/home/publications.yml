@@ -1590,7 +1590,7 @@ publications:
 
   - id: "biteso"
     type: "database"
-    title: "BITESO: Biblioteca digital del Teatro del Siglo de Oro"
+    title: "BITESO: Biblioteca Textual Siglo de Oro"
     authors: ["Álvaro Cuéllar", "Germán Vega García-Luengos"]
     year: "2026–actualidad"
     url: "https://etso.es/biteso"
