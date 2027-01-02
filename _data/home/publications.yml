@@ -1594,7 +1594,7 @@ publications:
     authors: ["Álvaro Cuéllar", "Germán Vega García-Luengos"]
     year: "2026–actualidad"
     url: "https://etso.es/biteso"
-    thumbnail: "/assets/images/pubs/etso.png"
+    thumbnail: "/assets/images/pubs/biteso.png"
     abstract:
       es: "Biblioteca de acceso abierto que reúne textos del Siglo de Oro procedentes, en su mayoría, de transcripciones automáticas de impresos y manuscritos antiguos."
       en: "Open-access library of Spanish Golden Age texts, most of them automatically transcribed from early printed books and manuscripts."
